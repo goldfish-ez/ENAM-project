@@ -1,5 +1,85 @@
 [
  {
+  "id": "8d26f2cb-95eb-478b-8cb5-d2b23cc6624f",
+  "ticker": "HDFCBANK",
+  "at": "2026-11-30T20:31:49+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+  "summary": "Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
+  "category": "management_change",
+  "source": "bse"
+ },
+ {
+  "id": "53afaa9d-bcab-41bb-9056-916e597eec51",
+  "ticker": "ETERNAL",
+  "at": "2026-11-30T20:01:36+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Eternal Limited has informed the exchange about schedule of participation in the investor group meeting.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6d68c58f-64c1-418f-9981-6bf94b0d83e8.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "44b169d3-9154-41af-8587-fe7f13375f83",
+  "ticker": "BAJFINANCE",
+  "at": "2026-11-30T18:08:22+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+  "summary": "Appointment of Shri Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer effective today i.e. 30 November 2026",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/734b7a80-2ba6-4add-9259-fe9c315defd9.pdf",
+  "category": "management_change",
+  "source": "bse"
+ },
+ {
+  "id": "f360b5a1-17be-4090-984d-b9308ea547ae",
+  "ticker": "TRENT",
+  "at": "2026-11-30T17:36:42+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "c540c34e-9106-4788-a5ab-ffd4efa3428a",
+  "ticker": "PIIND",
+  "at": "2026-11-30T17:23:04+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Intimation for interaction with Trust Mutual Fund",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/089d6ceb-c8fc-4d29-99b2-9bc5be38b5a4.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "89c89ef4-cd6e-4c9c-a455-249475ba685b",
+  "ticker": "HDFCBANK",
+  "at": "2026-11-30T12:29:35+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+  "summary": "Allotment of 1194520 equity shares pursuant to exercise of ESOP/RSU",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "40e0e13c-e11b-48e7-b9c6-61e4111b5053",
+  "ticker": "DIXON",
+  "at": "2026-11-29T13:26:35+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A of Part A of Schedule III of the said ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65da902c-a983-4348-82f8-5aa6299ed755.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "abe06ad1-3870-4830-a71b-7a2f689b8928",
+  "ticker": "BAJFINANCE",
+  "at": "2026-11-28T17:53:36+05:30",
+  "title": "Establishment Of Euro Medium Term Note Programme ('MTN Programme')",
+  "summary": "Establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/77ce40ed-ccd4-4c59-b454-b8da22611a0e.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
   "id": "bf02ac8e-689f-4786-a3e2-5fd8d3fbab42",
   "ticker": "KPITTECH",
   "at": "2026-11-27T20:00:31+05:30",
@@ -1477,536 +1557,6 @@
   "summary": "L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/86cb66bf-7e97-4d77-a803-40ae7750d8f2.pdf",
   "category": "press_release",
-  "source": "bse"
- },
- {
-  "id": "be305212-ae95-4757-93fe-23429494a3c8",
-  "ticker": "HDFCBANK",
-  "at": "2026-10-31T22:14:41+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-  "summary": "Disclosure under Regulation 30 read with Clause 7 of Paragraph A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b36ff756-1cf7-44a3-9b2c-4583e7e0e792.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "924bbea8-ad95-4772-af15-b51226af9464",
-  "ticker": "SUNPHARMA",
-  "at": "2026-10-31T20:14:03+05:30",
-  "title": "Completion And Results Of Postal Ballot Dated 01 October 2026",
-  "summary": "Completion and results of postal ballot dated 01 October 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e87d46d8-c447-4fc2-9b82-a95a8a922b0f.pdf",
-  "category": "postal_ballot",
-  "source": "bse"
- },
- {
-  "id": "7bdce317-b2e3-4c9b-86de-a59235d0e9f1",
-  "ticker": "DIXON",
-  "at": "2026-10-31T19:34:28+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Announcement under Regulation 30 of SEBI LODR- Copy of Newspaper publication of Un-audited Financial Results (Standalone & Consolidated) of the Company for the quarter and half year ended ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2336e442-6dfb-4af9-81c4-09a8770d2c94.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "e35ea451-a1f8-4dc0-9cba-c10cd3a02125",
-  "ticker": "SUNPHARMA",
-  "at": "2026-10-31T18:35:16+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Newspaper publication for unaudited financial results for the quarter and half year ended 30 September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9ce2ef60-0b4f-44dc-a3a0-435c1066af80.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "e9124441-0b8a-4501-a88e-d3adbbcbb1f2",
-  "ticker": "KPITTECH",
-  "at": "2026-10-31T18:19:18+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Cessation",
-  "summary": "Pursuant to Regulation 30 of the SEBI Listing Regulations, 2015, we would like to inform you that Prof. Rajiv Lal (DIN: 09360601) completed his 2nd term as an Independent Director of the ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ef51f1d4-0f28-478d-ba24-ea772334daa8.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "e37c5322-e4c3-4831-b3c6-48d5930f6d19",
-  "ticker": "LT",
-  "at": "2026-10-31T12:49:28+05:30",
-  "title": "Business Transfer Agreement With Vyoma.AI Limited (Vyoma), Wholly Owned Subsidiary Of The Company And Share Purchase Agreement Towards Sale Of Entire Stake Held In L&T Network Services Private Limited To Vyoma - Extension Of Timeline Of Completion",
-  "summary": "Update on Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/13e50739-50e7-4b5a-8dba-ac92ece6d35f.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "491a2b6d-04d1-46b9-a9d6-cbb68f0d0120",
-  "ticker": "DIXON",
-  "at": "2026-10-30T20:32:54+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Audio recording of the Conference Call held for Q2 Results of FY 2027",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/082ec2fb-f975-4058-aadb-d27d3e69a02d.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "bb9f8015-ef30-4520-b0de-2c31fcb077da",
-  "ticker": "SUNPHARMA",
-  "at": "2026-10-30T20:18:47+05:30",
-  "title": "Q2FY27 -Investor Call Audio Recording",
-  "summary": "Q2FY27- Investor Call Audio Recording",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5e1a8352-6166-444c-848a-29299a80a8d1.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "096f1e5a-3667-42a5-b4e2-ba8272ee52fc",
-  "ticker": "DIXON",
-  "at": "2026-10-30T16:19:51+05:30",
-  "title": "Results For The Quarter And Half Year Ended 30Th September, 2026",
-  "summary": "Results for the quarter and half year ended 30th September, 20206",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d7b8fffb-7a5f-4efa-9241-482c5d765f1d.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "573832b2-d25c-4a3e-a3b4-46c15e9b0178",
-  "ticker": "DIXON",
-  "at": "2026-10-30T16:09:12+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-  "summary": "Announcement under Regulation 30 of SEBI LODR- Change in Management",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/53529778-f611-4f21-b789-0bc1bf52e7e5.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "6019615a-1a68-4f5d-ad22-8e5830dceb28",
-  "ticker": "DIXON",
-  "at": "2026-10-30T16:06:10+05:30",
-  "title": "Board Meeting Outcome for Outcome Of Board Meeting Held On 30Th October, 2026",
-  "summary": "Outcome of Board Meeting held on 30th October, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4cee6de-593c-4f4c-a0b0-368c8d0aa43e.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "ec707522-529d-49a5-bc71-3e7f7df28129",
-  "ticker": "SUNPHARMA",
-  "at": "2026-10-30T15:17:46+05:30",
-  "title": "Appointment Of Statutory Auditors Pursuant To Mandatory Auditor Rotation",
-  "summary": "Board Meeting Outcome - Conclusion",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8c1e7a04-f30c-4229-8189-88b576aab720.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "130eee3b-b8b6-49c6-9a19-7b867a942435",
-  "ticker": "BAJFINANCE",
-  "at": "2026-10-30T14:49:27+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment",
-  "summary": "Allotment of Secured Redeemable Non-Convertible Debentures on Private Placement basis",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20d73044-2322-4d46-883f-67bff54a3b50.pdf",
-  "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "7bbcaf67-e404-4ffb-b7fd-07ff385fdb0a",
-  "ticker": "SUNPHARMA",
-  "at": "2026-10-30T14:14:55+05:30",
-  "title": "Unaudited Financial Results For The Quarter And Half Year Ended 30 September 2026",
-  "summary": "Unaudited Financial Results for the quarter and half year ended 30 September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/658231ad-7203-4355-be99-2a162b722c0c.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "6072d0f1-030e-4a8f-8880-4378c9fc184e",
-  "ticker": "HDFCBANK",
-  "at": "2026-10-30T13:24:55+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-  "summary": "Allotment of 46,75,598 equity shares pursuant to exercise of ESOP/RSU",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/38dab330-ca6e-4311-9679-7b47cebb7993.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "0df598a9-08f7-48f3-b53d-f69d332706e2",
-  "ticker": "POLYCAB",
-  "at": "2026-10-30T12:17:22+05:30",
-  "title": "Corporate Insolvency Resolution Process (CIRP)-Updates - Corporate Insolvency Resolution Process  (CIRP)",
-  "summary": "Order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c3d1ba29-6132-47b7-9f3b-79a294e53189.pdf",
-  "category": "litigation",
-  "source": "bse"
- },
- {
-  "id": "a56e304a-a629-417a-8882-023924df0b88",
-  "ticker": "SUNPHARMA",
-  "at": "2026-10-30T08:05:37+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-  "summary": "ILUMYA (tildrakizumab-asmm) approved in the U.S. for the treatment of adults with active Psoriatic Arthritis",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b8f28d0-1101-4b12-82d0-e2ef23c8ef6c.pdf",
-  "category": "press_release",
-  "source": "bse"
- },
- {
-  "id": "7cfb625b-b440-42b3-8146-92bd13235cd4",
-  "ticker": "CHOLAFIN",
-  "at": "2026-10-29T22:13:01+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-  "summary": "Intimation of allotment of equity shares on exercise of ESOPs",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ae42f10c-d2a1-46d3-a371-2c47ddf5f4a5.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "21f654b0-3568-4225-8da4-79097b69e400",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T21:17:13+05:30",
-  "title": "Audio Recording Of The Investor Conference Call",
-  "summary": "Find enclosed communication with respect to the link for the audio recording of the investor conference call on the performance of the Company for the quarter and half year ended 30th September ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4463a62c-65c7-4641-8d1f-e6b9325f005b.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "2c129e4c-a686-4ffc-a99c-a2f367d5ac33",
-  "ticker": "PIIND",
-  "at": "2026-10-29T18:27:26+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-  "summary": "PI Industries Limited has informed the Exchange about Press Release regarding unveiling of Pioxaniliprole, India's first indigenously discovered insecticide molecule.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f0bad671-e60b-43e2-8ce0-58f084da52fb.pdf",
-  "category": "press_release",
-  "source": "bse"
- },
- {
-  "id": "cfac591f-e2c3-44a0-9958-8a97c427d21e",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T16:43:09+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-  "summary": "Find enclosed the investor presentation on the performance of the Company for the quarter and half year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/83b2bead-08c8-4789-a658-7985de0c772f.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "29b51816-e553-4185-9a5c-72064ea8f7af",
-  "ticker": "TRENT",
-  "at": "2026-10-29T16:39:36+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-  "summary": "Investors'' Presentation on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5634f899-a008-45ab-b930-2b74cf08e566.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "ffa8ae18-f840-4cf4-965a-616cd00c62ee",
-  "ticker": "TRENT",
-  "at": "2026-10-29T16:36:32+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Retirement",
-  "summary": "Retirement of Mr. Noel N Tata as the Chairman",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6d04e12f-221f-4d62-925d-0792202a19e7.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "37dd4c42-b030-4d7b-9513-bf3026388a2d",
-  "ticker": "TRENT",
-  "at": "2026-10-29T16:34:37+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-  "summary": "Change in Directors",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b891b5ce-4d60-44f6-a01f-1bd507d5de0f.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "e12a0431-78d7-4f7d-85dc-2be70cc0647d",
-  "ticker": "TRENT",
-  "at": "2026-10-29T16:21:57+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-  "summary": "Press Release on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/984d68e3-738c-43cf-afd1-756b33f60610.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "d53eaf45-b3a2-4b76-95c4-35d69f117a62",
-  "ticker": "TRENT",
-  "at": "2026-10-29T16:11:11+05:30",
-  "title": "Board Meeting Outcome for Outcome Of Board Meeting Held Today I.E. 29Th October 2026",
-  "summary": "Outcome of Board Meeting held today i.e. 29th October 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b962e91a-b409-4f5f-a22f-3275c992153a.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "34e227a1-ebd2-4b77-98fb-cb8e66c7450e",
-  "ticker": "TRENT",
-  "at": "2026-10-29T16:08:09+05:30",
-  "title": "Outcome Of Board Meeting Held Today I.E. 29Th October 2026",
-  "summary": "Outcome of Board Meeting held today i.e. 29th October 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/386aab9b-d99c-44af-ba52-1bd95d49a60c.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "7f178831-2cb3-4a0d-913c-dc4899df10c2",
-  "ticker": "KPITTECH",
-  "at": "2026-10-29T16:04:12+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Newspaper advertisement regarding Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ec12024a-306f-4e5e-b516-cfda480e7093.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "d6bab95e-f802-44e9-befa-9f21ac8aa4bf",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T14:23:24+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Dividend Updates",
-  "summary": "The Board of Directors at its meeting held today has approved payment of interim dividend of Rs. 5.75 per equity share for the financial year ending 31st March 2027. \r\n\r\nFind enclosed the ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cc0c50f8-1d2d-4bbd-95bc-806513fe6062.pdf",
-  "category": "dividend",
-  "source": "bse"
- },
- {
-  "id": "05acb0c8-79a4-4a10-8699-9d45e9c4421e",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T14:20:00+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Date of payment of Dividend",
-  "summary": "The Board of Directors at its meeting held today has approved the payment of interim dividend of Rs. 5.75 per equity share for the financial year ending 31st March 2027.\r\n\r\nThe dividend ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a27ed780-8c39-4533-a783-817445f5f11d.pdf",
-  "category": "dividend",
-  "source": "bse"
- },
- {
-  "id": "4680660e-cf3c-4b0c-99fa-9949e760babe",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T14:16:03+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-  "summary": "Find enclosed the press release on the performance of the Company for the quarter and half year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a933af17-dee7-4d6f-a87c-48a70b3a532f.pdf",
-  "category": "press_release",
-  "source": "bse"
- },
- {
-  "id": "1e42f4cc-1281-4e85-abe4-874e9b70a670",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T14:13:36+05:30",
-  "title": "Corporate Action-Board approves Dividend",
-  "summary": "The Board of Directors of the Company at its meeting held today has approved payment of Interim dividend of Rs. 5.75 per equity share for the financial year ending 31st March 2027",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67b1b091-294b-47af-aee0-df9fa7211cee.pdf",
-  "category": "dividend",
-  "source": "bse"
- },
- {
-  "id": "1f0df7d6-ab0a-4d13-b4e7-5f477f62005d",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T14:09:12+05:30",
-  "title": "Audited Standalone And Unaudited Consolidated Financial Results Of The Company For The Quarter And Half Year Ended 30Th September 2026",
-  "summary": "Find enclosed the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ad6c765-6512-49a8-8de9-8bae58b913ca.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "92071a93-de8f-4923-85b6-f853a765c9b9",
-  "ticker": "ASIANPAINT",
-  "at": "2026-10-29T14:03:16+05:30",
-  "title": "Board Meeting Outcome for Financial Results And Interim Dividend",
-  "summary": "The Board of Directors at its meeting held today, 29th October 2026 has approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e20392a9-cbd5-4271-9ad1-450cad3ff835.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "a4e12714-297e-45e2-9f4a-9757a5f64ef5",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T22:05:36+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "We wish to inform you that the said recording can also be accessed on the Company's website at the link: https://www.kpit.com/investor-financials/",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/177db96b-825d-4e30-8988-d4cbba3cf92d.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "404491a6-4f3b-466f-9496-87951cefe7f7",
-  "ticker": "CHOLAFIN",
-  "at": "2026-10-28T21:32:39+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Intimation on upload of Audio recording of the earnings call",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e46a1538-e07e-41cd-8e11-7830b9c6bca4.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "1e7845ea-ba96-4134-9226-e5b2379f88c9",
-  "ticker": "LT",
-  "at": "2026-10-28T19:44:03+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Intimation to Stock Exchanges regarding publication of Financial Results in Newspapers",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/498df898-abfc-4569-b288-56622aa74bef.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "8285e7a1-d78d-46ff-ab46-fae476882893",
-  "ticker": "POLYCAB",
-  "at": "2026-10-28T17:41:24+05:30",
-  "title": "Intimation",
-  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/26cdd582-7e95-4019-88b5-fdff3d5e60e1.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "c505d671-ef3d-49b8-af78-47521cbf30f8",
-  "ticker": "SRF",
-  "at": "2026-10-28T17:32:56+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-  "summary": "Earnings Call Transcript",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c070ccdb-4abb-4aa2-a632-55a17a334e9c.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "32d73543-3cb4-420d-befd-1040242eb8d9",
-  "ticker": "TITAN",
-  "at": "2026-10-28T17:08:23+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Newspaper advertisement regarding loss of share certificate",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9f3b9502-95ac-4d8f-832e-175c7ca000df.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "0227e682-447f-45c9-9e24-0b57175220a2",
-  "ticker": "CHOLAFIN",
-  "at": "2026-10-28T14:42:12+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-  "summary": "Enclosed the investor presentation for the quarter ended 30-Sep-2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd632002-59d8-4789-81e6-e78080fa3211.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "b0a80b4b-b280-45ea-a1d5-6f18a24b3ce6",
-  "ticker": "TITAN",
-  "at": "2026-10-28T13:45:53+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Acquisition",
-  "summary": "The Company has incorporated a Wholly Owned Subsidiary in Carada in the name and Style of Titan Company Canada Inc.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a9b9bf7-babc-49c6-86d2-db3cf586ba5c.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "4f823a1d-90f4-4ad4-8bef-feefd56b2c2b",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T13:42:42+05:30",
-  "title": "Issue Of Letter Of Comfort In Favor Of KPIT Technologies (UK) Limited",
-  "summary": "KPIT Technologies Limited has informed the Exchange about Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited , a wholly-owned subsidiary of the Company.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/31980a61-8b0b-4f0e-8ec3-b3fea61c7ada.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "34e2f505-2bcb-4a11-8bcc-857b9226db94",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T13:39:10+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-  "summary": "KPIT Technologies Limited has informed the Exchange regarding Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/86d68230-8e70-43c7-abb0-ebaf541aeaa8.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "b04245a3-9e63-41d5-92b7-6ca2f2fe2d9d",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T13:36:46+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Acquisition",
-  "summary": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal to incorporate a wholly owned subsidiary in Vietnam .",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6ee0e49-1938-4648-a9e4-d6979352fe8e.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "15c8ef6f-e5b2-42b1-bb4a-512d26ce6b79",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T13:34:38+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
-  "summary": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the Strike-off of Somit Solutions Limited, wholly owned step-down subsidiary of the Company.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2c2c299b-f7bf-4edd-b15e-cedb0a5a14a8.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "158123ca-8b16-4a2d-bebf-fccbb4fe28d2",
-  "ticker": "CHOLAFIN",
-  "at": "2026-10-28T13:33:57+05:30",
-  "title": "Board Meeting Outcome for Outcome Of Board Meeting",
-  "summary": "Outcome of Board meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d501aed1-d204-4bec-8864-3ab042b4c7d9.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "89538fe6-7701-40e3-b617-f66f2212e6a8",
-  "ticker": "CHOLAFIN",
-  "at": "2026-10-28T13:30:54+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Issue of Securities",
-  "summary": "Approval of proposal for issue of securities by way of Qualified Institutions Placement",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e3c4132a-8825-4442-8858-452585040e9c.pdf",
-  "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "6d100ecb-3d4b-4b3f-ae7d-62e47026ba53",
-  "ticker": "CHOLAFIN",
-  "at": "2026-10-28T13:26:22+05:30",
-  "title": "Audited Financial Results For The Quarter And Half Year Ended 30 September, 2026",
-  "summary": "Audited Financial Results for the quarter and half year ended 30 September, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1d651fc4-f14d-4463-8df4-e3870306d21f.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "3de7c5ad-7775-470e-84f0-0dff9d585701",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T13:17:35+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-  "summary": "Investor Update - Q2 FY 2026-27 Results",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f901b2e2-5991-467d-836f-623b8eefdbb9.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "0eca8e8e-9c7d-4df7-b059-f62d6ec77512",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T12:57:52+05:30",
-  "title": "Board Meeting Outcome for Financial Results For Quarter And Half Year Ended September 30, 2026",
-  "summary": "Financial Results for Quarter and half year ended September 30, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/741a7974-4bc2-47a3-b638-63131bfd70a0.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "dee630d4-e8e3-4121-a8b4-08bfdb2e0f1c",
-  "ticker": "KPITTECH",
-  "at": "2026-10-28T12:52:56+05:30",
-  "title": "Financial Results For September 30, 2026",
-  "summary": "Financial Results for September 30, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c0d52f59-f997-494d-918e-7e0d4d3eda65.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "ec5b190e-b037-4cb0-91a8-d037cfad8574",
-  "ticker": "POLYCAB",
-  "at": "2026-10-28T10:21:03+05:30",
-  "title": "Corporate Insolvency Resolution Process (CIRP)-Updates - Corporate Insolvency Resolution Process  (CIRP)",
-  "summary": "Update on NCLAT order dated October 27, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ead5c0dc-e464-4e53-8006-b861205174a9.pdf",
-  "category": "litigation",
   "source": "bse"
  }
 ]
