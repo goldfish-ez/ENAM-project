@@ -1,5 +1,95 @@
 [
  {
+  "id": "f3efb414-97de-429c-b379-3fd9cae858cd",
+  "ticker": "TRENT",
+  "at": "2026-12-03T17:44:56+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/815f2805-e0a9-4639-aae8-ec7ae6f77cb9.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "4f97c5d1-fdd6-4f4e-81f1-899e4a078d50",
+  "ticker": "PERSISTENT",
+  "at": "2026-12-03T17:42:09+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "The Intimation of Investor/Analyst Session Scheduled to be held on Tuesday, December 8, 2026, is as enclosed.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc176b68-de1c-4b91-9c21-e0c051328b9b.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "137557df-0f00-443d-9468-6921ca8ed44d",
+  "ticker": "KPITTECH",
+  "at": "2026-12-03T17:10:59+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Newspaper advertisement and communication to shareholders",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79aa3511-9ef1-496a-9f2d-2e2f5c43e47d.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "2b7fdd36-6ccf-4ce6-8f62-b80d79241b4a",
+  "ticker": "TITAN",
+  "at": "2026-12-03T16:52:05+05:30",
+  "title": "Intimation of Repayment of Commercial Paper (CP)",
+  "summary": "Redemption of Commercial Paper",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4ff6f3e-6b5e-4cfa-94af-776b6151d3ff.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "8b347473-6e18-4a39-a9c9-bba8170abf1a",
+  "ticker": "BAJFINANCE",
+  "at": "2026-12-03T15:20:24+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+  "summary": "Intimation of allotment of equity shares under Employee Stock Option Scheme, 2009",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c569857-6fd3-4fd6-af8e-7164b6e074eb.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "5abcf758-65b0-43c2-9a79-4813a5b46c39",
+  "ticker": "PIIND",
+  "at": "2026-12-03T15:04:22+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Copy of Newspaper Publication",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4db2c481-ef74-4eda-9dcf-c930afafd9e3.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "5071d211-8065-464e-a71f-67a5f61ea551",
+  "ticker": "BAJFINANCE",
+  "at": "2026-12-03T13:02:49+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment",
+  "summary": "Allotment of Secured Redeemable Non-Convertible Debentures on Private Placement Basis",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6e764d5a-0ec6-45a6-8e79-079a1a2fd008.pdf",
+  "category": "fund_raise",
+  "source": "bse"
+ },
+ {
+  "id": "cb4c2321-c208-4a72-846a-f5673557a8cf",
+  "ticker": "LT",
+  "at": "2026-12-02T21:40:56+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Schedule of Analyst / Institutional Investors'' Meet",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7f56872d-0111-4e5a-9ded-fe5cd2b0c3e7.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "1ccc4343-da14-4565-b2f5-a16bf4da5cf5",
+  "ticker": "ETERNAL",
+  "at": "2026-12-02T20:34:45+05:30",
+  "title": "General Update",
+  "summary": "General update",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/75ecfa98-9e1a-4931-8fee-1d98bdc96bd4.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
   "id": "c2148c33-4e37-4c13-9cd3-98aa3aff6b7d",
   "ticker": "SUNPHARMA",
   "at": "2026-12-02T17:17:14+05:30",
@@ -1617,76 +1707,6 @@
   "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A of Part A of Schedule III of the said ....",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/12486329-18b7-4e94-a0e6-4b851e757235.pdf",
   "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "4912db6e-c1a7-4283-afbb-d72af3e50efc",
-  "ticker": "SUNPHARMA",
-  "at": "2026-11-02T20:58:13+05:30",
-  "title": "Rumour verification - Regulation 30(11)",
-  "summary": "Clarification regarding news report relating to the Company''s Assam facility",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bbe06aa-8721-4e47-b0b1-985a91279ce9.pdf",
-  "category": "press_release",
-  "source": "bse"
- },
- {
-  "id": "fa36cde7-2447-4f2a-8bd4-4d99941bbc20",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-02T19:17:27+05:30",
-  "title": "Shareholder Meeting / Postal Ballot-Outcome of EGM",
-  "summary": "Summary of proceedings of Extraordinary General Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5f21f715-4d81-4470-9e3b-2ca076cf4e22.pdf",
-  "category": "postal_ballot",
-  "source": "bse"
- },
- {
-  "id": "4af229f2-39ef-4980-a1a7-c3e0a1a49c84",
-  "ticker": "LT",
-  "at": "2026-11-02T17:53:21+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-  "summary": "Transcript of Q2/ H1 FY27 Earnings Call",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8a69245-c1f1-4bc3-a7c9-9dbc5795aae8.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "b7973cf1-9ab6-46f6-8975-89195ed32106",
-  "ticker": "SUNPHARMA",
-  "at": "2026-11-02T14:23:57+05:30",
-  "title": "Clarification Sought From Sun Pharmaceutical Industries Ltd",
-  "summary": "The Exchange has sought clarification from Sun Pharmaceutical Industries Ltd on November 2, 2026, with reference to news appeared in https://www.thehindu.com/ dated October 30, 2026 quoting ....",
-  "url": "https://www.bseindia.com/stock-share-price/x/x/524715/",
-  "category": "press_release",
-  "source": "bse"
- },
- {
-  "id": "bf31fdcb-d512-4b5a-8d47-567d52e00a4c",
-  "ticker": "TRENT",
-  "at": "2026-11-02T13:27:38+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Newspaper Publication on Unaudited Financial Results(Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/773ac0af-b53b-4ef9-9866-32dac67c2935.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "09edf4d4-f1a1-43f1-a026-86fbe3468759",
-  "ticker": "TITAN",
-  "at": "2026-11-02T11:55:20+05:30",
-  "title": "Update on board meeting",
-  "summary": "Titan Company Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 05/11/2026 ,inter alia, to consider and approve The Board of Directors will consider ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72932d36-3aeb-428f-99c7-c419f121669b.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "833e55a7-6c4c-498a-b036-5aba03db10d8",
-  "ticker": "LT",
-  "at": "2026-11-02T10:16:54+05:30",
-  "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-  "summary": "L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/86cb66bf-7e97-4d77-a803-40ae7750d8f2.pdf",
-  "category": "press_release",
   "source": "bse"
  }
 ]
