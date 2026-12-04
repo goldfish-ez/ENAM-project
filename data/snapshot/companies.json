@@ -2,91 +2,91 @@
  {
   "ticker": "HDFCBANK",
   "price": 862,
-  "mcap": 1332103,
-  "priceAsOf": "2026-12-03"
+  "mcap": 1330653,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "BAJFINANCE",
-  "price": 1091,
-  "mcap": 691641,
-  "priceAsOf": "2026-12-03"
+  "price": 1060,
+  "mcap": 672887,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "CHOLAFIN",
-  "price": 1775,
-  "mcap": 152925,
-  "priceAsOf": "2026-12-03"
+  "price": 1733,
+  "mcap": 148609,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "TITAN",
-  "price": 4612,
-  "mcap": 409251,
-  "priceAsOf": "2026-12-03"
+  "price": 4575,
+  "mcap": 406162,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "TRENT",
-  "price": 3445,
-  "mcap": 183965,
-  "priceAsOf": "2026-12-03"
+  "price": 3354,
+  "mcap": 178862,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "ASIANPAINT",
-  "price": 2587,
-  "mcap": 249317,
-  "priceAsOf": "2026-12-03"
+  "price": 2576,
+  "mcap": 247118,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "DIXON",
-  "price": 13200,
-  "mcap": 80860,
-  "priceAsOf": "2026-12-03"
+  "price": 12785,
+  "mcap": 78255,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "PIIND",
-  "price": 1646,
-  "mcap": 24956,
-  "priceAsOf": "2026-12-03"
+  "price": 1617,
+  "mcap": 24530,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "SRF",
-  "price": 2630,
-  "mcap": 77870,
-  "priceAsOf": "2026-12-03"
+  "price": 2603,
+  "mcap": 77156,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "POLYCAB",
-  "price": 7513,
-  "mcap": 113396,
-  "priceAsOf": "2026-12-03"
+  "price": 7349,
+  "mcap": 110757,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "PERSISTENT",
-  "price": 6148,
-  "mcap": 101955,
-  "priceAsOf": "2026-12-03"
+  "price": 6160,
+  "mcap": 102154,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "KPITTECH",
-  "price": 510,
-  "mcap": 13981,
-  "priceAsOf": "2026-12-03"
+  "price": 511,
+  "mcap": 14020,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "SUNPHARMA",
-  "price": 1900,
-  "mcap": 458534,
-  "priceAsOf": "2026-12-03"
+  "price": 1872,
+  "mcap": 449251,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "LT",
-  "price": 4130,
-  "mcap": 568392,
-  "priceAsOf": "2026-12-03"
+  "price": 4111,
+  "mcap": 565598,
+  "priceAsOf": "2026-12-04"
  },
  {
   "ticker": "ETERNAL",
-  "price": 376,
-  "mcap": 362902,
-  "priceAsOf": "2026-12-03"
+  "price": 371,
+  "mcap": 358462,
+  "priceAsOf": "2026-12-04"
  }
 ]

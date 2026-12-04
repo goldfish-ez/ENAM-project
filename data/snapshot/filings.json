@@ -1,5 +1,45 @@
 [
  {
+  "id": "a2f02057-e2a5-445e-b641-d5d28f586b6c",
+  "ticker": "PERSISTENT",
+  "at": "2026-12-04T19:53:46+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Newspaper Advertisement dated December 4, 2026, is as enclosed.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/28e2df10-8a4b-418c-b60a-662926701eab.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "52bc1b05-d338-4c72-8727-b77c9de22913",
+  "ticker": "DIXON",
+  "at": "2026-12-04T18:09:46+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/524759f2-4a15-4e74-a4b7-b9636b4124bb.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "82ed19e3-5b41-4502-8c51-ed614d43c7ca",
+  "ticker": "PERSISTENT",
+  "at": "2026-12-04T17:02:54+05:30",
+  "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
+  "summary": "The Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOP Trust of the Company in a scheduled manner dated December 4, 2026, is as enclosed.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c7b69a8e-e1cb-4d62-8f23-fce13e9375cf.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "0eb06e10-04be-4bbe-908d-5d930ef39bc7",
+  "ticker": "ETERNAL",
+  "at": "2026-12-04T12:07:18+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Updates on Acquisition",
+  "summary": "Eternal Limited has informed the exchange regarding acquisition of shares of Vivish Technologies Private Limited and sale of shares of Adonmo Private Limited.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/00b9ce9f-c3e5-4e40-85ac-2da0e67f92a0.pdf",
+  "category": "M&A",
+  "source": "bse"
+ },
+ {
   "id": "f3efb414-97de-429c-b379-3fd9cae858cd",
   "ticker": "TRENT",
   "at": "2026-12-03T17:44:56+05:30",
@@ -1627,86 +1667,6 @@
   "summary": "The Outcome of the Special Committee Meeting held on November 4, 2026, for allotment of NCDs is as enclosed.",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e05f8c9-956c-4fbc-9e8e-3f6aa4694621.pdf",
   "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "6d63d4ee-8385-435a-a754-5c9cd8f47463",
-  "ticker": "KPITTECH",
-  "at": "2026-11-03T22:14:42+05:30",
-  "title": "Intimation Regarding The Change In The Address Of The Corporate Office Of The Kfin Technologies Limited, Registrar And Share Transfer Agent With Effect From December 1, 2026.",
-  "summary": "Intimation regarding the change in the address of the Corporate Office of the KFin Technologies Limited, Registrar and Share Transfer Agent with effect from December 1, 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6b5ac8ab-73ab-44fe-824a-d794314fe3cd.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "fdeadc38-9476-42fa-919d-0c3e9be9497a",
-  "ticker": "CHOLAFIN",
-  "at": "2026-11-03T22:11:23+05:30",
-  "title": "Intimation Of Change In Corporate Office Address Of The RTA",
-  "summary": "Intimation of change in Corporate Office Address of the RTA.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/77c6f181-eccd-4c46-a7b9-c37153b074d5.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "8b103ff9-12d6-44fd-8e1b-7cacf6c34e99",
-  "ticker": "KPITTECH",
-  "at": "2026-11-03T22:00:54+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-  "summary": "Transcript of the Post Earnings Conference call for the quarter ended September 30, 2026, conducted on October 28, 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7331811-fe14-4c79-896d-f0a9df901335.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "d5a4458c-f512-4936-81bd-18ea915a7927",
-  "ticker": "CHOLAFIN",
-  "at": "2026-11-03T21:48:42+05:30",
-  "title": "Intimation Of Change In Corporate Office Address Of The RTA Of The Company",
-  "summary": "Intimation of change in Corporate Office Address of the RTA of the Company.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/272509dd-ec5c-497b-bfc0-2e5e45d9994e.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "5596273f-725d-43ab-9f7d-814cbe4e06d0",
-  "ticker": "ASIANPAINT",
-  "at": "2026-11-03T18:15:27+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-  "summary": "Find enclosed the transcript of the investor conference call held on 29th October 2026 on the performance of the Company for the quarter and half year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ee7e6efe-1f9b-4b5e-bff7-1da18902ffeb.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "c1839d86-64fb-4058-9623-040b8fb53fe3",
-  "ticker": "DIXON",
-  "at": "2026-11-03T17:30:11+05:30",
-  "title": "Announcement Under Regulation 30 Of SEBI LODR- Intimation Regarding Change In The Corporate Office Of The Registrar And Share Transfer Agent (RTA) Of The Company",
-  "summary": "Announcement under Regulation 30 of SEBI LODR- Intimation regarding change in the Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Company with effect from 1st December, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d219f169-7be4-4d16-9697-1251e8767e69.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "d348b3d0-dd7f-49b2-a0b1-d95c8697064c",
-  "ticker": "POLYCAB",
-  "at": "2026-11-03T15:55:35+05:30",
-  "title": "Announcement Under Regulation 30 (LODR)-Allotment Of ESOP / ESPS",
-  "summary": "Disclosure of allotment of Equity shares pursuant to Employee Stock Options Scheme, 2018 of Polycab India Limited",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6c644005-9bd2-42f5-b61b-556e8c885e2d.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "c20a4206-4700-4f69-a5ef-fd9ae96107fd",
-  "ticker": "DIXON",
-  "at": "2026-11-03T11:22:54+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A of Part A of Schedule III of the said ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/12486329-18b7-4e94-a0e6-4b851e757235.pdf",
-  "category": "investor_meetings",
   "source": "bse"
  }
 ]
