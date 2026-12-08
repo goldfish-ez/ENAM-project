@@ -1,5 +1,125 @@
 [
  {
+  "id": "e4006808-3b31-4773-9c11-38cbace86be1",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-07T23:23:06+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+  "summary": "Change in senior management personnel",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
+  "category": "management_change",
+  "source": "bse"
+ },
+ {
+  "id": "99af1452-3d3e-43c5-a6d7-4b90f61f41a5",
+  "ticker": "DIXON",
+  "at": "2026-12-07T22:28:04+05:30",
+  "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+  "summary": "Shareholder Meeting/ Postal Ballot- Notice of Postal Ballot",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e24f559f-30d0-47d9-8504-b7200192fbf1.pdf",
+  "category": "postal_ballot",
+  "source": "bse"
+ },
+ {
+  "id": "63a8fddf-f4b9-4652-832f-6031353b8ac0",
+  "ticker": "BAJFINANCE",
+  "at": "2026-12-07T22:07:37+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "The audio recording of the investor call has been hosted on the website of the Company and is available https://www.aboutbajajfinserv.com/finance-investor-relations-quarterly-earnings-call",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/086c2408-b938-4127-83d1-5910134af87b.pdf",
+  "category": "earnings_call",
+  "source": "bse"
+ },
+ {
+  "id": "b9a21a83-3302-440f-99dc-4548354428a3",
+  "ticker": "DIXON",
+  "at": "2026-12-07T19:01:16+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements)\r\nRegulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "f23c3f17-b723-4e8c-8d5e-d6c780ffb41c",
+  "ticker": "TITAN",
+  "at": "2026-12-07T17:44:26+05:30",
+  "title": "Intimation of Repayment of Commercial Paper (CP)",
+  "summary": "Redemption of Commercial Paper",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/baa902cc-8836-4384-a489-ecfaf3135c2b.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "fa7c6c95-4d34-499d-81c1-4e0d652f3cc7",
+  "ticker": "TITAN",
+  "at": "2026-12-07T17:39:49+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Schedule of Analyst / Institutional Investor Meeting",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe4f4db3-0c2d-4191-b48f-8a824c6d4230.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "e86c84e5-5589-42f2-8b98-27d6beec5b09",
+  "ticker": "POLYCAB",
+  "at": "2026-12-07T16:51:34+05:30",
+  "title": "Intimation",
+  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9822c397-8264-45f8-b422-102511759447.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "0c17a246-6de5-4784-a2ed-753dee0aa1f6",
+  "ticker": "TRENT",
+  "at": "2026-12-07T16:09:07+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f18c0552-e056-4c67-9999-8612ef60bb08.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "094b11fd-2697-4643-add3-783fe048cf3e",
+  "ticker": "LT",
+  "at": "2026-12-07T15:50:11+05:30",
+  "title": "Compliances-Reg. 57 (1) - Certificate of interest payment/Principal in case of NCD ",
+  "summary": "Certificate under Regulation 57 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Certificate of interest payment for ISIN - INE018A08BL4",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/83503ba5-4c6b-4fe1-9945-8bac83920536.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "8dcad2ac-843e-47c5-b6c0-868a1b3c3573",
+  "ticker": "BAJFINANCE",
+  "at": "2026-12-07T12:18:36+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+  "summary": "Investor/Analyst Group Meet Presentation",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "2b434986-5f7f-46ca-a81b-893c2db66f0d",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-05T19:10:14+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
+  "summary": "Find enclosed intimation pertaining to the effectiveness of the scheme of amalgamation of Nova Surface - Care Centre Private Limited with Harind Chemicals and Pharmaceuticals Private Limited",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a63f741d-85b6-44fe-8485-8d5d3ca73316.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "e3f31d64-2a44-4b1b-9a8b-79c106d27d6d",
+  "ticker": "POLYCAB",
+  "at": "2026-12-05T18:23:37+05:30",
+  "title": "Intimation",
+  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4e93bb2-196f-45ab-843d-118787ff7080.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
   "id": "a2f02057-e2a5-445e-b641-d5d28f586b6c",
   "ticker": "PERSISTENT",
   "at": "2026-12-04T19:53:46+05:30",
@@ -1307,366 +1427,6 @@
   "summary": "L&T bags (Significant*) order from Noida Metro for Aqua Line Extension",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8269aea9-54c0-4a24-a615-6dda0ab8f054.pdf",
   "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "62fe4e58-cfce-4996-aa60-1e2f715e50e5",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-07T16:12:07+05:30",
-  "title": "Submission Of Half Yearly Report For FY2026-27",
-  "summary": "Submission of half-yearly report for the FY2026-27 containing the Financial Performance of the Company during the half-year ended 30 September 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/88c1f74a-5faf-4951-bd1c-87ac9c742fd0.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "703b45ec-657c-437b-b91e-78e37d0b453f",
-  "ticker": "KPITTECH",
-  "at": "2026-11-07T14:47:55+05:30",
-  "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-  "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Ms. Hemlata Shende & PACs",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/703B45EC_657C_437B_B91E_78E37D0B453F_144749.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "03e5bea9-bf4e-4334-8f5d-328e588381ed",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-06T22:28:09+05:30",
-  "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
-  "summary": "Intimation under Regulation 30 and 44 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0926e958-96d9-4537-ae2b-188dfe3eb1d1.pdf",
-  "category": "postal_ballot",
-  "source": "bse"
- },
- {
-  "id": "e3733e07-d1a7-4b44-ade2-d9a6882e69fb",
-  "ticker": "POLYCAB",
-  "at": "2026-11-06T22:02:15+05:30",
-  "title": "Intimation",
-  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72c96165-b9ed-4b62-ac86-80cc440b32ff.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "d1aaeb85-6ca1-4b7d-9c05-4eb4916c7455",
-  "ticker": "ASIANPAINT",
-  "at": "2026-11-06T21:58:36+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-  "summary": "This is to inform you that the shareholders of the Company have today, i.e. 6th November 2026 approved the appointment of Mr. Leo Puri as an Independent Director of the Company. Mr. Leo ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c6c189db-e010-4c6e-a997-b50d6d33767a.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "4309c275-8b2b-4c7e-ab79-d462ab07815f",
-  "ticker": "ASIANPAINT",
-  "at": "2026-11-06T21:41:36+05:30",
-  "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
-  "summary": "Please find enclosed the voting results of Postal Ballot pursuant to Regulation 44 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dd885c0b-f490-4da2-9fcc-a0ef6cfb76a3.pdf",
-  "category": "postal_ballot",
-  "source": "bse"
- },
- {
-  "id": "4e64425b-a1b2-4110-9300-00521a8fab34",
-  "ticker": "ASIANPAINT",
-  "at": "2026-11-06T21:37:13+05:30",
-  "title": " Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
-  "summary": "Please find enclosed the scrutinizer''s report on the remote e-Voting and the voting results of Postal Ballot pursuant to Regulation 30 and Regulation 44 of the SEBI (Listing Obligations ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ddc90afe-51c7-4e86-984c-dbb5d641c44e.pdf",
-  "category": "postal_ballot",
-  "source": "bse"
- },
- {
-  "id": "f1b76f73-5eea-417e-8914-8caef01ebf2f",
-  "ticker": "TITAN",
-  "at": "2026-11-06T16:58:57+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Newspaper Publication for Unaudited Financial results for the second quarter and half year ended 30th September 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a4fd562e-8ef5-4e10-8ba9-d2ae42ae09e1.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "bfd899f9-9048-4d86-8a91-b9d2008f2b83",
-  "ticker": "LT",
-  "at": "2026-11-06T15:33:17+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Schedule of Analyst / Institutional Investors'' Meet",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e23e65f-ffbd-4e61-be8c-a57227966831.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "5fea9c99-8c10-43f5-b4c3-3181c1faf7fd",
-  "ticker": "PIIND",
-  "at": "2026-11-06T15:15:30+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-  "summary": "Newspaper Advertisement for the Unaudited Financial Results- September 30, 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/071ff837-a606-47f8-a266-0d5ae67adcb8.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "08a97585-c1de-4883-b15d-c0e2aba71a19",
-  "ticker": "TRENT",
-  "at": "2026-11-06T10:35:13+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of schedule of Analyst / Institutional Investors Meeting.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/11b1a994-4cb5-4dc8-98ea-73923446674c.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "2f1814b6-221f-4151-83d3-dce3aa6fa2ac",
-  "ticker": "PERSISTENT",
-  "at": "2026-11-05T23:21:51+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment",
-  "summary": "The intimation of the allotment of Commercial Paper (CPs) dated November 5, 2026, is as enclosed.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/73a8c540-4229-4137-8e2b-5aae04fa0a35.pdf",
-  "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "db01e383-01c4-4d7d-a65a-64d127833002",
-  "ticker": "TITAN",
-  "at": "2026-11-05T20:37:26+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Analyst Call Recording",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e7a2f589-b1f3-4953-a599-4d4a69a4c5cd.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "9fe24176-bed0-4206-9717-23b4afe63ad4",
-  "ticker": "TITAN",
-  "at": "2026-11-05T18:49:12+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Retirement",
-  "summary": "Retirement of Mr. Noel. N. Tata as Director and Vice-Chairman",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2144a96-1845-46b3-b1d6-2df374df6da1.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "ab8859c9-d283-43d7-aeb2-07a2556f1b08",
-  "ticker": "TITAN",
-  "at": "2026-11-05T18:35:30+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Appointment of Statutory Auditor/s",
-  "summary": "Intimation of Appointment of Statutory Auditor",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/939e5a87-b131-40be-b3c2-01910374f132.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "abc5d7e8-36f5-44ee-8678-5d4995a63a8e",
-  "ticker": "TITAN",
-  "at": "2026-11-05T18:21:28+05:30",
-  "title": "Intimation of Repayment of Commercial Paper (CP)",
-  "summary": "Redemption of Commercial Paper",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/deb45e3f-138c-4626-9eb0-c50ccd2e472d.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "01951765-180f-4be0-9dd6-b9d6cf3c536b",
-  "ticker": "TITAN",
-  "at": "2026-11-05T17:52:12+05:30",
-  "title": "Certificate Pursuant To SEBI Circular No. SEBI/HO/DDHS/P/CIR/2021/613 Dated August 10, 2021",
-  "summary": "Certificate pursuant to SEBI Circular no. SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/490ddc98-98d3-4352-a32c-86bc66274864.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "6cae5e85-e0dc-4fa9-8f43-11b4bedd4333",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-05T17:46:29+05:30",
-  "title": "Board Meeting Intimation for PI 2026-Special Committee Meeting Of Board Of Directors Of The Company For Determining The Price Of Warrants To Be Issued To Bajaj Finserv Ltd., Promoter And Holding Company",
-  "summary": "Bajaj Finance Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 10/11/2026 ,inter alia, to consider and approve the price of warrants to be issued ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/191d3534-ded0-412c-9b3e-a8fbe7c38d5a.pdf",
-  "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "5bff416b-08d4-4393-837b-d70b6cd21fac",
-  "ticker": "PIIND",
-  "at": "2026-11-05T17:31:48+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Audio Recording of Earnings Conference Call pertaining to the Unaudited Financial Results for the quarter and half year ended September 30, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cf5f08e-3f34-42ca-b792-3542b5c5c490.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "5030ef0e-7f6e-4c7f-814f-ca9dd2d4d7bb",
-  "ticker": "DIXON",
-  "at": "2026-11-05T17:19:14+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-  "summary": "The Company has allotted 37,750 equity shares under DIXON ESOP 2020 on 05th November 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bdab8a75-541a-4c8e-bd67-a4c1e81d0a22.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "0a5a3742-0860-4183-8398-4af9b686b08f",
-  "ticker": "TITAN",
-  "at": "2026-11-05T17:14:28+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-  "summary": "Second Quarter Earnings presentation for FY 2026-27",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4287a766-ee46-4987-a623-d5715303854c.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "ee6123a8-c373-465b-9347-34adbc250091",
-  "ticker": "TITAN",
-  "at": "2026-11-05T17:02:10+05:30",
-  "title": "Outcome Of The Board Meeting In Accordance With The SEBI (Listing Obligations And Disclosure Requirements) Regulation, 2015",
-  "summary": "Outcome of the Board Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/86009cba-ca03-4d35-bad8-b1988cfcff13.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "f812f3fb-5c87-411c-b6b5-0a8a027d1968",
-  "ticker": "TITAN",
-  "at": "2026-11-05T16:54:25+05:30",
-  "title": "Board Meeting Outcome for Outcome Of The Board Meeting In Accordance With The SEBI (Listing Obligations And Disclosure Requirements) Regulation, 2015",
-  "summary": "Outcome of the Board Meeting in accordance with the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f184c63a-0cc8-4b24-a986-d19bb481b501.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "7fa195bb-8195-4bab-bbfd-1bc23fc1d3a8",
-  "ticker": "DIXON",
-  "at": "2026-11-05T16:36:05+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-  "summary": "Announcement under Regulation 30 of SEBI LODR- Transcript of the Q2 FY 27 Earnings Conference Call held on 30th October, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/995a3a71-4a1e-4c1f-a29a-6c6747e4ca10.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "7d026280-2bf6-4569-adec-f10fec9516c8",
-  "ticker": "SRF",
-  "at": "2026-11-05T16:33:51+05:30",
-  "title": "Change In Corporate Office Address Of Kfin Technologies Limited, Registrar And Share Transfer Agent (RTA) Of The Company.",
-  "summary": "Change in Corporate Office Address of Kfin Technologies Limited, Registrar And Share Transfer Agent (RTA) of the Company.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cc9e3b7c-587d-43e3-a940-c2550cf9f234.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "78a3ce2d-446b-4f51-a324-fe3260d4b875",
-  "ticker": "SUNPHARMA",
-  "at": "2026-11-05T15:57:15+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of Schedule of Analyst/Institutional Investor Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/50d58706-f181-4522-8799-b05f65780ce8.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "422b0517-a207-4bee-a859-2a5a0358f96f",
-  "ticker": "SRF",
-  "at": "2026-11-05T13:07:37+05:30",
-  "title": "Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-  "summary": "Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/55173153-1fa0-40c4-acbb-6ec58db8fc4a.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "15b57806-4f9e-4626-9b84-c97b4ccf82ee",
-  "ticker": "PIIND",
-  "at": "2026-11-04T22:39:32+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
-  "summary": "Presentation of Earnings Conference Call pertaining to the Unaudited Financial Results for the quarter and half year ended September 30, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1b2efc0-65ef-4331-94b0-651af8d6c597.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "9c9819aa-3b37-4dff-8d15-532f67e1b6fc",
-  "ticker": "PIIND",
-  "at": "2026-11-04T19:44:26+05:30",
-  "title": "Results For The Quarter And Half Year Ended September 30, 2026",
-  "summary": "Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ea13d73-9456-4f65-a0b1-9d9ab974a0ac.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "c7192181-2726-4d45-8ff9-02693e650353",
-  "ticker": "PIIND",
-  "at": "2026-11-04T19:38:36+05:30",
-  "title": "Board Meeting Outcome for Outcome Of The Board Meeting Held On November 4, 2026",
-  "summary": "Outcome of the Board Meeting held on November 4, 2026 for approval of unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b392507-6551-45d6-8410-645b6365fe85.pdf",
-  "category": "results",
-  "source": "bse"
- },
- {
-  "id": "ecf46d00-c6c2-4c87-8431-cf9854103756",
-  "ticker": "SUNPHARMA",
-  "at": "2026-11-04T19:19:52+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-  "summary": "Q2FY27 Earnings Call Transcript",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "ea811131-d45a-40ed-8e27-324c46e3e413",
-  "ticker": "LT",
-  "at": "2026-11-04T18:48:07+05:30",
-  "title": "Intimation Under SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Change In Corporate Office Address Of Registrar And Share Transfer Agent",
-  "summary": "Change in Corporate office Address of Registrar and Share Transfer Agent",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a1e858a-92de-4d39-9433-a8d3d62ccd22.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "dad6e0d3-5539-4255-b64d-f2fb296d085a",
-  "ticker": "CHOLAFIN",
-  "at": "2026-11-04T18:41:46+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Upload of Earnings Call Transcript in the Company''s website.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fac6e26a-3d87-457c-9832-84a2228e0a01.pdf",
-  "category": "earnings_call",
-  "source": "bse"
- },
- {
-  "id": "aa9f67f9-d2df-4e64-b288-9b8b3fc1a25d",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-04T15:23:15+05:30",
-  "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
-  "summary": "Submission of Voting Results and Scrutinizer''s Report",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a2e82696-5059-47a4-9c36-8399f022f4f0.pdf",
-  "category": "postal_ballot",
-  "source": "bse"
- },
- {
-  "id": "5f5b780c-c4f7-43a4-96d4-02c2f3b1cb0e",
-  "ticker": "PERSISTENT",
-  "at": "2026-11-04T15:07:07+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment",
-  "summary": "The intimation of the allotment of Non-convertible Debentures dated November 4, 2026, is as enclosed.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/258dfe1d-7ec3-4563-863f-330be44338eb.pdf",
-  "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "9def2f80-68a4-4981-875d-5bab9b24ccef",
-  "ticker": "PERSISTENT",
-  "at": "2026-11-04T15:00:41+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Meeting Updates",
-  "summary": "The Outcome of the Special Committee Meeting held on November 4, 2026, for allotment of NCDs is as enclosed.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e05f8c9-956c-4fbc-9e8e-3f6aa4694621.pdf",
-  "category": "fund_raise",
   "source": "bse"
  }
 ]
