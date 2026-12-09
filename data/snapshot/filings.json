@@ -1,5 +1,65 @@
 [
  {
+  "id": "c279d37b-4433-4567-9b56-e9519b6c0e1b",
+  "ticker": "PERSISTENT",
+  "at": "2026-12-08T19:18:09+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "The Outcome of Investor/analyst session held on Tuesday, December 8, 2026, is as enclosed.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/baf5fb6b-f2b5-48d7-9486-a84bf8506e57.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "0cdbb0fa-df38-42fc-a513-26e708200b16",
+  "ticker": "POLYCAB",
+  "at": "2026-12-08T18:34:34+05:30",
+  "title": "Intimation",
+  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/80164b8a-ef86-4ac3-b244-dc82d6085faa.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "0802bea5-176c-4c03-a2c8-50ff44fb3ca7",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-08T17:57:15+05:30",
+  "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+  "summary": "The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 08, 2026 for Sattva Holding and ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0802BEA5_176C_4C03_A2C8_50FF44FB3CA7_175707.pdf",
+  "category": "M&A",
+  "source": "bse"
+ },
+ {
+  "id": "f0af2920-3225-4178-9286-8af25f20c53f",
+  "ticker": "DIXON",
+  "at": "2026-12-08T15:01:47+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Announcement under Regulation 30 of SEBI LODR- Newspaper Publication regarding completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ceba5b64-c264-4276-940f-10495ddb18d0.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "076cb202-a99c-4076-8f3e-9987a28d036c",
+  "ticker": "LT",
+  "at": "2026-12-08T13:25:23+05:30",
+  "title": "Execution Of Joint Venture Agreement Between L&T Energy Green Tech Limited And Panipat Green Hydrogen Private Limited, Its Subsidiary, With Torrent Power Limited",
+  "summary": "Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ffbb3dc5-3ba1-4037-b199-36181cc9c410.pdf",
+  "category": "M&A",
+  "source": "bse"
+ },
+ {
+  "id": "b3cfa9c8-d46d-4a9b-8881-9da1eb24e323",
+  "ticker": "LT",
+  "at": "2026-12-08T09:45:32+05:30",
+  "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+  "summary": "L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/562c1c30-eb18-4f03-b867-3dfe8d7b463a.pdf",
+  "category": "press_release",
+  "source": "bse"
+ },
+ {
   "id": "e4006808-3b31-4773-9c11-38cbace86be1",
   "ticker": "HDFCBANK",
   "at": "2026-12-07T23:23:06+05:30",
