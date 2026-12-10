@@ -1,5 +1,45 @@
 [
  {
+  "id": "67a2bc0e-8ae2-44af-bd7d-9da949c6b6c0",
+  "ticker": "CHOLAFIN",
+  "at": "2026-12-09T19:04:39+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment",
+  "summary": "Company confirms allotment of 45000 units of secured redeemable ncds on 9th Dec 2026",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a3ba2265-c6b6-40ba-be78-0642c7d9b6af.pdf",
+  "category": "fund_raise",
+  "source": "bse"
+ },
+ {
+  "id": "610de424-003f-496e-b49c-8fa92362a74f",
+  "ticker": "LT",
+  "at": "2026-12-09T18:40:08+05:30",
+  "title": "Updates With Regard To Scheme Of Arrangement",
+  "summary": "Updates with regard to scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5df4c94a-fc0a-4cdb-be40-5bfa00cfdae7.pdf",
+  "category": "M&A",
+  "source": "bse"
+ },
+ {
+  "id": "204a07b3-8ce4-4482-b880-c5d1d84d4b4e",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-09T16:00:16+05:30",
+  "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+  "summary": "Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Notice of Postal Ballot",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
+  "category": "postal_ballot",
+  "source": "bse"
+ },
+ {
+  "id": "73ee4eb3-3aea-4896-886e-b3b02c986562",
+  "ticker": "DIXON",
+  "at": "2026-12-09T11:38:32+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff815bc0-0a20-498c-9c50-1388824b94f1.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
   "id": "c279d37b-4433-4567-9b56-e9519b6c0e1b",
   "ticker": "PERSISTENT",
   "at": "2026-12-08T19:18:09+05:30",
@@ -1427,66 +1467,6 @@
   "summary": "PI 2026 - Special Committee of the Board of Directors of the Company (''Committee'') at its meeting held today i.e., 10 November 2026, has approved the issue of 5,74,25,740 Warrants to ....",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/41e7bb57-172f-4858-a5ac-8c15fe653e81.pdf",
   "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "ef2058e0-4b17-483f-80b7-7dce8d89ef05",
-  "ticker": "CHOLAFIN",
-  "at": "2026-11-09T18:54:18+05:30",
-  "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
-  "summary": "Intimation on despatch of Postal Ballot Notice to Shareholders",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3ceef3ba-18f9-4d77-a990-fe2801500231.pdf",
-  "category": "postal_ballot",
-  "source": "bse"
- },
- {
-  "id": "dfe10250-1d80-4d73-8087-2a6b334c69c1",
-  "ticker": "ASIANPAINT",
-  "at": "2026-11-09T18:04:50+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "The Company will be participating in the analyst/institutional investor conferences/meetings on 18th and 19th November 2026 as per enclosed schedule.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8a988798-8c55-42be-a6ce-6cb97abd6d5c.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "769b3262-c815-4606-bf17-4546257a6965",
-  "ticker": "TITAN",
-  "at": "2026-11-09T15:03:37+05:30",
-  "title": "Intimation of Repayment of Commercial Paper (CP)",
-  "summary": "Redemption of Commercial Paper",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f1adda02-5720-474e-8cd2-5632e9218b7d.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "9b0043c0-516d-4a44-860f-cf505912e561",
-  "ticker": "TITAN",
-  "at": "2026-11-09T14:53:11+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Schedule of Analyst / Institutional Investor Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ced01c36-48bf-4c4c-a74b-d17875a41c27.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "6370a445-0701-4839-ab7e-265ad59d5691",
-  "ticker": "TRENT",
-  "at": "2026-11-09T13:01:18+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of schedule of analyst / institutional Investors Meetings",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bca602f2-cf50-4964-8641-a88186d2b914.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "64936a52-eff1-44b5-8d2c-7b6f402261a2",
-  "ticker": "LT",
-  "at": "2026-11-09T10:35:44+05:30",
-  "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-  "summary": "L&T bags (Significant*) order from Noida Metro for Aqua Line Extension",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8269aea9-54c0-4a24-a615-6dda0ab8f054.pdf",
-  "category": "unclassified",
   "source": "bse"
  }
 ]
