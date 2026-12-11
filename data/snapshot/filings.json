@@ -1,5 +1,55 @@
 [
  {
+  "id": "ab11cda0-955b-45df-b7e2-eb148347f94e",
+  "ticker": "TITAN",
+  "at": "2026-12-10T23:57:34+05:30",
+  "title": "Intimation of Repayment of Commercial Paper (CP)",
+  "summary": "Redemption of Commercial Paper",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20833899-2c9d-4fbc-9a9b-0591aae08805.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "1d9b74bf-21c6-4cba-8402-f6b255862c0d",
+  "ticker": "CHOLAFIN",
+  "at": "2026-12-10T20:57:01+05:30",
+  "title": " Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+  "summary": "Enclosed the scrutinizer report and the voting results",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b3f46992-ae32-40d5-bff6-53d8722a75d6.pdf",
+  "category": "postal_ballot",
+  "source": "bse"
+ },
+ {
+  "id": "59ceb6dd-9fc4-45c4-affd-48ed8518e46e",
+  "ticker": "ETERNAL",
+  "at": "2026-12-10T19:31:32+05:30",
+  "title": "ESG Rating",
+  "summary": "Eternal Limited has filed with exchange ESG rating assigned by CFC Finlease Private Limited.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a45cd68c-6412-455a-a160-4b27cd580aae.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "7e753acc-8449-4711-b9b2-2c3ae436da11",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-10T13:59:39+05:30",
+  "title": "ESG Rating",
+  "summary": "Find enclosed the communication pertaining to the ESG Rating received by the Company from CFC Finlease Private Limited",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/327959b6-1c78-4eac-aaac-a64c8a71ef84.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "a969782a-7e2f-4c58-9029-6e95905b045e",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-10T12:05:27+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Newspaper publication confirming the dispatch of Postal Ballot Notice",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/118f949f-6550-42df-9214-a44214df2ba3.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
   "id": "67a2bc0e-8ae2-44af-bd7d-9da949c6b6c0",
   "ticker": "CHOLAFIN",
   "at": "2026-12-09T19:04:39+05:30",
@@ -1447,26 +1497,6 @@
   "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for KAMA Realty (Delhi) Ltd & PACs",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/469C1B94_9D51_4A59_AB80_C6998F68C3FC_130826.pdf",
   "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "dff7d1e2-500b-498c-9b9a-52b2cb4641a8",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-10T12:23:10+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment",
-  "summary": "Outcome of PI 2026 - Allotment Committee meeting held on 10 November 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84c0dbf5-4b55-41b9-ab7b-e20d9fe359a9.pdf",
-  "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "f9a4f2e2-4e74-49fd-a6bd-9df8d6045e71",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-10T12:12:31+05:30",
-  "title": "Board Meeting Outcome for Outcome Of The Meeting Of PI 2026- Special Committee Of Board Of Directors Held On 10 November 2026",
-  "summary": "PI 2026 - Special Committee of the Board of Directors of the Company (''Committee'') at its meeting held today i.e., 10 November 2026, has approved the issue of 5,74,25,740 Warrants to ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/41e7bb57-172f-4858-a5ac-8c15fe653e81.pdf",
-  "category": "fund_raise",
   "source": "bse"
  }
 ]
