@@ -1,5 +1,135 @@
 [
  {
+  "id": "5cf41acc-49d7-4e9c-ae69-81371b11f17c",
+  "ticker": "DIXON",
+  "at": "2026-12-15T16:15:51+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "bf1c3045-529c-4710-97a6-23a5f0f74a71",
+  "ticker": "PIIND",
+  "at": "2026-12-15T14:34:03+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Newspaper Advertisement regarding Notice to the Equity Shareholders of the Company relating to transfer of Equity Shares to Investor Education and Protection Fund",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3b4a4523-6e33-4a43-bbc3-461663f238db.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "6eefc943-14de-4c60-9857-74fba27adf3f",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-15T14:14:21+05:30",
+  "title": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+  "summary": "The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 15, 2026 for Geetanjali Trading ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6EEFC943_14DE_4C60_9857_74FBA27ADF3F_141404.pdf",
+  "category": "M&A",
+  "source": "bse"
+ },
+ {
+  "id": "82a6e7e1-f42a-48f0-a44e-773051d9d073",
+  "ticker": "CHOLAFIN",
+  "at": "2026-12-15T13:24:08+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+  "summary": "Intimation on Allotment of shares on exercise of ESOP",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e61cea1b-01f4-44f5-a751-11f632ace869.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "fb10243d-9c38-4ed5-afe1-5cf0ed0617d3",
+  "ticker": "CHOLAFIN",
+  "at": "2026-12-15T13:05:04+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+  "summary": "Intimation on release of credit rating by S&P is enclosed.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5723bcaa-84be-4381-ba92-59ab02fa02b0.pdf",
+  "category": "credit_rating",
+  "source": "bse"
+ },
+ {
+  "id": "f4cc937a-e553-4f72-ae43-081264186a28",
+  "ticker": "TITAN",
+  "at": "2026-12-15T12:38:43+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Schedule of Analyst / Institutional Investor Meeting",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3673e1e7-d81b-4861-b5be-68a8d2177eb1.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "ef40f69b-2645-45f3-8dba-f2a907d04877",
+  "ticker": "TRENT",
+  "at": "2026-12-15T10:43:23+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6944f03-e5e6-498a-b098-1212ed290ba9.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "5e4e9028-0723-4e91-95a0-5ec1a33f88a2",
+  "ticker": "LT",
+  "at": "2026-12-14T20:17:14+05:30",
+  "title": "Execution Of Shareholders'' Agreement And Share Subscription Agreement By Vyoma.AI Limited And Its Subsidiary, LTN Compute Private Limited, With NVIDIA Corporation And Allotment Of Shares Subscribed",
+  "summary": "Execution of Shareholders'' Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c0ed16f4-ded9-4783-b6b9-5875ff85d05b.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "6627d104-a8da-4384-a757-fe32453b2b33",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-14T20:02:53+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+  "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
+  "category": "management_change",
+  "source": "bse"
+ },
+ {
+  "id": "432aa753-c3a2-425c-8433-513fe444c3d0",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-14T19:47:19+05:30",
+  "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+  "summary": "Grant of Stock Options and Restricted Stock Units under ESOP/ RSU scheme",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "2719f98b-890d-48f7-a0e1-4fb558d4e80c",
+  "ticker": "TITAN",
+  "at": "2026-12-14T18:39:14+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment",
+  "summary": "Allotment of Non-Convertible Debentures on Private Placement basis",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/89233934-d800-4267-8419-0e268982681d.pdf",
+  "category": "fund_raise",
+  "source": "bse"
+ },
+ {
+  "id": "abf3dcb9-bd36-4d92-bc44-78c137f7a7f8",
+  "ticker": "PIIND",
+  "at": "2026-12-14T18:10:30+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Intimation for interaction with Analysts/ Investor(s)",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/19f0e1a0-8f08-4cc6-9619-8f54ab85dcc2.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "f70e5196-10c4-42a2-967f-323d7a83da5d",
+  "ticker": "LT",
+  "at": "2026-12-14T13:19:05+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+  "summary": "Please find enclosed intimation with respect to ESG Rating",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e82e276-9f19-487c-b44e-570dd1ea7785.pdf",
+  "category": "credit_rating",
+  "source": "bse"
+ },
+ {
   "id": "5d9dd3d1-5173-4eb9-9381-1b3a93cdfee3",
   "ticker": "SRF",
   "at": "2026-12-11T21:03:29+05:30",
@@ -1417,126 +1547,6 @@
   "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5d2906c-bc39-4fc9-8d6c-821f2f1c8789.pdf",
   "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "a2b35342-24af-4d94-8e8e-0979ce9813bd",
-  "ticker": "SRF",
-  "at": "2026-11-14T11:24:06+05:30",
-  "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-  "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for KAMA Realty (Delhi) Ltd",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/A2B35342_24AF_4D94_8E8E_0979CE9813BD_112402.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "44ba0161-d9e4-4bd1-aae7-eb3bc46319dd",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-13T16:30:11+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-  "summary": "Re-appointment of Mr. V. Srinivasa Rangan as the Whole-time Director(designated as Executive Director) of HDFC Bank Limited.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b9eb8a8-fa88-453b-810f-b55034589aac.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "94a791b3-a42c-471c-89d8-8bdcdaa36328",
-  "ticker": "PIIND",
-  "at": "2026-11-13T13:06:18+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation for interaction with ICICI Prudential Asset Management Company Limited",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e5a4d73-d057-44bf-b0d9-0ba63cec02d9.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "ae1fadc1-1107-422a-9a6d-097e5d56319c",
-  "ticker": "TRENT",
-  "at": "2026-11-13T11:25:01+05:30",
-  "title": "Reminder Letter To Shareholders To Dematerialise The Shares",
-  "summary": "Reminder letter to shareholders to Dematerialise the Shares",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ce3cb1dd-0d97-4fd3-8c15-78b958145ad4.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "de6e1de9-dd31-442b-bc7e-2e9c215b7bad",
-  "ticker": "SRF",
-  "at": "2026-11-13T11:15:07+05:30",
-  "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-  "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for KAMA Realty (Delhi) Ltd",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/DE6E1DE9_DD31_442B_BC7E_2E9C215B7BAD_111502.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "cf9c4d4e-68f7-4bac-a5f2-2a83f7055887",
-  "ticker": "TITAN",
-  "at": "2026-11-12T18:41:08+05:30",
-  "title": "Intimation of Repayment of Commercial Paper (CP)",
-  "summary": "Redemption of Commercial Paper",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/77999e05-06f6-4ed6-9998-f9a775dc5c4f.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "16286674-572c-48bc-a47c-b8a9d5c07363",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-12T17:27:27+05:30",
-  "title": "Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-  "summary": "Approval from the Reserve Bank of India for re-appointment of Mr. V. Srinivasa Rangan as the Whole-time Director (designated as Executive Director) of HDFC Bank Limited",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6df1f05c-9926-47ce-9896-94c41bdb71ab.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "11e7e700-4f15-431d-8fca-b32a49c3b975",
-  "ticker": "KPITTECH",
-  "at": "2026-11-12T16:32:19+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of the investor / analyst conference scheduled on Wednesday, November 18, 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7320672-e51f-4047-b49e-e53cbe71a0ad.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "a1bf53a3-9bed-4f91-bfde-ca40a6c2f528",
-  "ticker": "KPITTECH",
-  "at": "2026-11-12T16:28:44+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of the investor / analyst conference scheduled on Monday, November 16, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/df35ab63-de36-4daf-b7c4-04c5d2fba0b9.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "c893c34b-5cd3-48b5-9ab3-c16a2ec40606",
-  "ticker": "TITAN",
-  "at": "2026-11-12T15:24:10+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Schedule of Analyst / Institutional Investor Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/71268b4d-2f12-447d-bf1e-28310f485d17.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "79f22cb2-fee0-4d03-a8c0-1fe31e06e341",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-12T14:21:58+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of Schedule of Analyst/Institutional Investor Meetings under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d01ef203-cd61-4f19-b88b-7a373979e5b5.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "722c2303-8a86-44cd-8e5e-75321b112bce",
-  "ticker": "PIIND",
-  "at": "2026-11-12T10:30:14+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-  "summary": "Transcript of the Earnings Conference Call pertaining to the Unaudited Financial Results for the quarter and half year ended September 30, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/484ab886-ee3e-47e4-b37f-df779a55297b.pdf",
-  "category": "results",
   "source": "bse"
  }
 ]
