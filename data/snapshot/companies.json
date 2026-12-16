@@ -1,92 +1,92 @@
 [
  {
   "ticker": "HDFCBANK",
-  "price": 872,
-  "mcap": 1346011,
+  "price": 879,
+  "mcap": 1356738,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "BAJFINANCE",
-  "price": 1084,
-  "mcap": 688084,
+  "price": 1079,
+  "mcap": 684753,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "CHOLAFIN",
-  "price": 1749,
-  "mcap": 149998,
+  "price": 1746,
+  "mcap": 149736,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "TITAN",
-  "price": 4754,
-  "mcap": 422031,
+  "price": 4734,
+  "mcap": 420278,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "TRENT",
-  "price": 3129,
-  "mcap": 166864,
+  "price": 3155,
+  "mcap": 168251,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "ASIANPAINT",
-  "price": 2618,
-  "mcap": 251166,
+  "price": 2583,
+  "mcap": 247790,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "DIXON",
-  "price": 12582,
-  "mcap": 77012,
+  "price": 12507,
+  "mcap": 76553,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "PIIND",
-  "price": 1322,
-  "mcap": 20065,
+  "price": 1312,
+  "mcap": 19905,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "SRF",
-  "price": 2622,
-  "mcap": 77726,
+  "price": 2629,
+  "mcap": 77930,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "POLYCAB",
-  "price": 7478,
-  "mcap": 112693,
+  "price": 7408,
+  "mcap": 111646,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "PERSISTENT",
-  "price": 6275,
-  "mcap": 104061,
+  "price": 6292,
+  "mcap": 104351,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "KPITTECH",
-  "price": 540,
-  "mcap": 14796,
+  "price": 536,
+  "mcap": 14698,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "SUNPHARMA",
-  "price": 2059,
-  "mcap": 493963,
+  "price": 2084,
+  "mcap": 500093,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "LT",
-  "price": 4347,
-  "mcap": 598159,
+  "price": 4290,
+  "mcap": 590268,
   "priceAsOf": "2026-12-16"
  },
  {
   "ticker": "ETERNAL",
-  "price": 411,
-  "mcap": 396533,
+  "price": 407,
+  "mcap": 392721,
   "priceAsOf": "2026-12-16"
  }
 ]
