@@ -1,5 +1,45 @@
 [
  {
+  "id": "56a45281-a69a-47a0-907d-cf0dcbb0a052",
+  "ticker": "LT",
+  "at": "2026-12-15T21:35:43+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Diversification / Disinvestment",
+  "summary": "Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad) Limited",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "23d85544-938b-4e0b-92fa-05dfc6712254",
+  "ticker": "POLYCAB",
+  "at": "2026-12-15T19:38:24+05:30",
+  "title": "Intimation",
+  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f79481d5-58fe-4e4b-95d5-aed5c93a8de7.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "be3456cb-b867-41d3-ae63-d598243141b1",
+  "ticker": "SUNPHARMA",
+  "at": "2026-12-15T17:54:55+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+  "summary": "Update on International Credit Ratings",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5aa2dd6c-5158-4793-8af2-e91c530d03c2.pdf",
+  "category": "credit_rating",
+  "source": "bse"
+ },
+ {
+  "id": "2edfa866-63b9-4dd2-9f94-7ee4c8950126",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-15T17:43:35+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+  "summary": "Appointment of Independent Directors",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd719304-3f1f-455b-9976-63202256a92b.pdf",
+  "category": "management_change",
+  "source": "bse"
+ },
+ {
   "id": "5cf41acc-49d7-4e9c-ae69-81371b11f17c",
   "ticker": "DIXON",
   "at": "2026-12-15T16:15:51+05:30",
