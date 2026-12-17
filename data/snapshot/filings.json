@@ -1,5 +1,55 @@
 [
  {
+  "id": "2634f2ce-1ad3-4c53-a06e-bc1cf943e0d6",
+  "ticker": "PERSISTENT",
+  "at": "2026-12-17T17:15:43+05:30",
+  "title": "Intimation Of Proposed Secondary Market Purchase Of Persistent Shares By ESOP Trust Of The Company In A Scheduled Manner",
+  "summary": "The Intimation of proposed secondary market purchase of Persistent Shares of ESOP trust of the Company in a scheduled manner, is as enclosed.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/aa5c0ad4-df9e-46f2-9378-11ca0d762800.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "2064d2f9-449a-47f7-b098-16f1b8592490",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-17T14:16:58+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+  "summary": "Allotment of 12,96,876 equity shares pursuant to exercise of ESOP/RSU",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92de06fc-76e4-4cd1-834c-4d9f5a27477d.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "6a28a901-5242-4865-9eda-0b5850a43ac8",
+  "ticker": "LT",
+  "at": "2026-12-17T14:03:20+05:30",
+  "title": "Intimation Regarding The Sad Demise Of Shri A. M. Naik, Chairman Emeritus",
+  "summary": "Intimation regarding the sad demise of Shri A. M. Naik, Chairman Emeritus",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31dcc6a-4db3-4396-9049-13cb058b52ea.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "a8b64153-5129-4a84-87dd-619ae899f607",
+  "ticker": "DIXON",
+  "at": "2026-12-17T13:51:30+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "7f4171d0-49a2-4ce7-8fd0-9a1a20995202",
+  "ticker": "TRENT",
+  "at": "2026-12-17T11:07:38+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Newspaper Publication confirming the dispatch of Postal Ballot Notice",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c78b9e7-fda7-4111-813f-e2f313e50f76.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
   "id": "17290d0a-3fa0-48c5-8633-6aa8f7996521",
   "ticker": "POLYCAB",
   "at": "2026-12-16T19:13:33+05:30",
@@ -1627,76 +1677,6 @@
   "summary": "Outcome of QIP 2026 - Allotment Committee Meeting",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a6d81afd-41a5-496e-b6f3-228f23346f39.pdf",
   "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "cf5ed6f2-10c8-4de2-9ff8-dd1c5b76606c",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-16T23:51:54+05:30",
-  "title": "Outcome Of QIP - 2026 Special Committee Meeting",
-  "summary": "Outcome of QIP - 2026 Special Committee Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95153dec-f5c7-4013-90b5-92e3c1d7c92a.pdf",
-  "category": "fund_raise",
-  "source": "bse"
- },
- {
-  "id": "e9fe5561-060d-49ae-833d-4f8ec04b39f0",
-  "ticker": "KPITTECH",
-  "at": "2026-11-16T20:16:16+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Outcome of Investor conference held on Monday, November 16, 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd66e516-a621-4f15-ab01-439c886c14bd.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "58a2028b-d9d9-453f-a886-3e9a37203f0e",
-  "ticker": "DIXON",
-  "at": "2026-11-16T20:11:55+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements",
-  "summary": "Announcement under Regulation 30 of SEBI LODR- Dixon Technologies (India) Limited executed an Asset Purchase Agreement with Vimal Plast (India) Private Limited",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7c441734-0d84-47ac-8fef-831908ec674d.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "d51dbd69-b71b-4451-bb1f-2ac9a82ee78d",
-  "ticker": "POLYCAB",
-  "at": "2026-11-16T17:52:59+05:30",
-  "title": "Intimation",
-  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f81a8e9b-2133-4827-9a7e-7e82fa7ee92b.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "ab98b808-1997-488f-9f33-8fe2a00b3e1d",
-  "ticker": "DIXON",
-  "at": "2026-11-16T17:43:16+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A of Part A of Schedule III of the said ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9f32b982-5393-4f42-a661-adcbc5db6d12.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "63660ecd-fa89-424d-b49b-b043c5b21b40",
-  "ticker": "TRENT",
-  "at": "2026-11-16T16:58:41+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-  "summary": "Please find enclosed the credit rating pursuant to regulation 30 of SEBI Listing Regulations 2015.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4c31e194-fe41-4e54-9862-fdda5efccb7b.pdf",
-  "category": "credit_rating",
-  "source": "bse"
- },
- {
-  "id": "8aa2a6aa-2e81-4b3d-b47b-f2b935f405bc",
-  "ticker": "POLYCAB",
-  "at": "2026-11-16T11:25:15+05:30",
-  "title": "Intimation",
-  "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5d2906c-bc39-4fc9-8d6c-821f2f1c8789.pdf",
-  "category": "investor_meetings",
   "source": "bse"
  }
 ]
