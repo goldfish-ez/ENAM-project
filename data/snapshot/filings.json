@@ -1,5 +1,25 @@
 [
  {
+  "id": "89a868ce-655e-4741-85ec-26b8464e5b29",
+  "ticker": "SUNPHARMA",
+  "at": "2026-12-18T19:51:51+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+  "summary": "Assignment of Credit Rating to Organon & Co.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3e33e115-20f6-48db-a6fb-495f71f1bd77.pdf",
+  "category": "credit_rating",
+  "source": "bse"
+ },
+ {
+  "id": "7cd72e5a-70a3-4bb2-80d3-95fdd26bc0e0",
+  "ticker": "ETERNAL",
+  "at": "2026-12-18T19:22:55+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Eternal Limited has informed the exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a17640da-f28f-4e96-bbbd-999380ba5a95.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
   "id": "2634f2ce-1ad3-4c53-a06e-bc1cf943e0d6",
   "ticker": "PERSISTENT",
   "at": "2026-12-17T17:15:43+05:30",
@@ -1617,66 +1637,6 @@
   "summary": "Intimation for interaction with Kotak Mahindra Asset Management",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ba2bd8a2-217f-4a0e-8421-b40fbfba9250.pdf",
   "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "1bd79894-a9bf-4c11-8b49-ec7ae0401b4e",
-  "ticker": "SRF",
-  "at": "2026-11-17T17:49:46+05:30",
-  "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-  "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for KAMA Realty (Delhi) Ltd",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1BD79894_A9BF_4C11_8B49_EC7AE0401B4E_174933.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "1853dac3-3a4a-4cc2-b9f9-fdabe7691ada",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-17T15:47:31+05:30",
-  "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
-  "summary": "Grant of stock options and restricted stock units under ESOP/RSU Scheme",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5f857401-ae59-416d-9fa3-95705fa2e4d0.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "f62bb2d0-0ee8-4208-825a-fec2e2a06df3",
-  "ticker": "TRENT",
-  "at": "2026-11-17T14:06:38+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of schedule of Analyst / Institutional Investors Meetings",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/68f10113-f839-4891-994e-312e5df5ebf0.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "b7e6c91a-d507-4650-809a-5eb0ece1342f",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-17T13:54:37+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-  "summary": "Allotment of 14,12,278 equity shares pursuant to the exercise of ESOP/RSU.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3c252309-6a76-41db-b704-e8c0e51c8d14.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "efbedf7f-7e7c-4555-98c2-0b8eb4d4dcbe",
-  "ticker": "SRF",
-  "at": "2026-11-17T10:25:26+05:30",
-  "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-  "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Kama Realty (Delhi) Ltd",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/EFBEDF7F_7E7C_4555_98C2_0B8EB4D4DCBE_102517.pdf",
-  "category": "M&A",
-  "source": "bse"
- },
- {
-  "id": "76e655d6-20c8-4493-a535-9660ce0f7f2b",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-17T08:22:00+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment",
-  "summary": "Outcome of QIP 2026 - Allotment Committee Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a6d81afd-41a5-496e-b6f3-228f23346f39.pdf",
-  "category": "fund_raise",
   "source": "bse"
  }
 ]
