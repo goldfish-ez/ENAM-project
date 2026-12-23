@@ -1,5 +1,65 @@
 [
  {
+  "id": "efe1a7d5-e42f-42ba-8260-8668a6b1226e",
+  "ticker": "ETERNAL",
+  "at": "2026-12-23T19:50:58+05:30",
+  "title": "ESG Rating",
+  "summary": "Eternal Limited has filed with exchange ESG rating assigned by SES ESG Research Private Limited.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/284a56b8-916d-4ff7-a1d4-2bf1409f82fc.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "bc90a1a3-02da-4eaf-aafa-6d5864f9dd18",
+  "ticker": "TITAN",
+  "at": "2026-12-23T19:09:31+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Intimation of Closure of Trading Window",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7dffc191-2777-4146-b17e-489329cf47e8.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "ab0617fe-cc8b-485a-a66e-4fef66633b5f",
+  "ticker": "CHOLAFIN",
+  "at": "2026-12-23T17:57:31+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment",
+  "summary": "Company confirms allotment of 100000 units of secured redeemable rated listed ncds on 23rd Dec 2026",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a6da692f-8c23-4cfa-b3f9-12c4b37f9aa3.pdf",
+  "category": "fund_raise",
+  "source": "bse"
+ },
+ {
+  "id": "9adb6660-a065-45f5-9fc3-0dd14579f217",
+  "ticker": "KPITTECH",
+  "at": "2026-12-23T16:59:31+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Trading window for trading in the securities of the Company will be closed from Friday, January 01, 2027, and shall open 48 hours after the declaration of unaudited financial results of ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76b78267-f31f-4182-acc7-1b6b13fcf5eb.pdf",
+  "category": "results",
+  "source": "bse"
+ },
+ {
+  "id": "a8f978e5-b11f-4315-ab45-e36cf25ad76a",
+  "ticker": "LT",
+  "at": "2026-12-23T15:43:08+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Intimation of closure of trading window",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5b3eca0f-2111-482f-8484-8dc18b79555c.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "82ea323c-ceb7-4203-a507-d7119feb3412",
+  "ticker": "LT",
+  "at": "2026-12-23T15:38:48+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Newspaper Publication",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/835432f3-bb7b-4481-9993-9e68c113c94a.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
   "id": "86741ca8-e9be-4d97-8d14-dace961eacc3",
   "ticker": "SRF",
   "at": "2026-12-22T18:52:45+05:30",
