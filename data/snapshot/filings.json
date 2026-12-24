@@ -1,5 +1,65 @@
 [
  {
+  "id": "57a48d61-64ea-43e6-8b8c-d408dc28e372",
+  "ticker": "CHOLAFIN",
+  "at": "2026-12-24T22:19:12+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Qualified Institutional Placement",
+  "summary": "Intimation on Qualified Institutions Placement - Issue closure, issue price and approval of Placement Document",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/97c40afd-b765-4f58-9ea7-2b4ad78d9e27.pdf",
+  "category": "fund_raise",
+  "source": "bse"
+ },
+ {
+  "id": "efbb3084-efb2-43d1-a8cb-f8fdad706408",
+  "ticker": "PERSISTENT",
+  "at": "2026-12-24T22:13:28+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "The intimation of the closure of the trading window is as enclosed.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca161476-b68d-4e86-b665-e065bf39728e.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "6bdd0b83-f814-481b-bb2b-e62d7f234b3a",
+  "ticker": "PIIND",
+  "at": "2026-12-24T19:21:56+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Intimation for Closure of Trading Window.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a0bd75a-dae2-46d1-90c6-8ed349d1c50b.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "46154d9a-fdc2-4e48-80d4-1144583deef9",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-24T16:05:54+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "This is to inform that SEBI vide its Circular dated 30th January 2026 has decided to open special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5cf24fbb-d096-48f1-b528-895430504a6e.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "3f35eac0-4a7f-447a-be55-65efe0d08172",
+  "ticker": "SRF",
+  "at": "2026-12-24T15:12:33+05:30",
+  "title": "Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+  "summary": "Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/28f12389-238d-43ab-b6ad-ccef3815e299.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "2e0e676f-4589-4b28-ab61-b0666415b267",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-24T12:43:28+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+  "summary": "Allotment of equity shares pursuant to exercise of ESOP/RSU",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/58acdab2-06e7-47a1-ae08-5017e98a618b.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
   "id": "efe1a7d5-e42f-42ba-8260-8668a6b1226e",
   "ticker": "ETERNAL",
   "at": "2026-12-23T19:50:58+05:30",
@@ -1547,76 +1607,6 @@
   "summary": "Intimation of Institutional Analyst(s)/Investor(s) meet",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf",
   "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "4fd407d2-9ee2-4f92-bbb6-3099de69eb30",
-  "ticker": "SUNPHARMA",
-  "at": "2026-11-23T20:35:26+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-  "summary": "International Credit Ratings",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
-  "category": "credit_rating",
-  "source": "bse"
- },
- {
-  "id": "9f22a25f-df75-4b64-adf9-146531bd274e",
-  "ticker": "DIXON",
-  "at": "2026-11-23T17:56:31+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7322e4c-db56-440d-b959-598efb0d2ad4.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "522f4ee6-cf07-4f8f-8c9c-49db68c888b4",
-  "ticker": "ASIANPAINT",
-  "at": "2026-11-23T17:41:39+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Find enclosed communication with respect to the institutional investor meeting to be held on 27th November 2026.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "0ba4ecdf-82e8-4d7c-b1a9-ee0ecfeaec6e",
-  "ticker": "TITAN",
-  "at": "2026-11-23T16:56:51+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-  "summary": "Ratings update from ICRA Ltd.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a62cc35a-de57-4529-a9bf-28828e95882c.pdf",
-  "category": "credit_rating",
-  "source": "bse"
- },
- {
-  "id": "63dfbd65-69c8-448f-95fa-18a03bf2b6d9",
-  "ticker": "KPITTECH",
-  "at": "2026-11-23T15:43:39+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of the investor / analyst conference scheduled on Friday, November 27, 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/24d59434-af12-4d7e-8c5f-f4d4a92c4905.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "414edffa-5b30-4aa0-ab6b-a1e1948edf33",
-  "ticker": "LT",
-  "at": "2026-11-23T09:30:55+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-  "summary": "Larsen & Toubro Secures (Large*) Order for Deploying AI Cluster",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6961c994-01be-4b8d-85ac-5c857530ea43.pdf",
-  "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "f17ccb65-6885-4a42-8559-0d478fb6e481",
-  "ticker": "PERSISTENT",
-  "at": "2026-11-23T07:45:59+05:30",
-  "title": "Company Statement",
-  "summary": "The Company Statement dated November 23, 2026, is as enclosed.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0be22638-c6d1-4e15-bd51-01e7be54ddcb.pdf",
-  "category": "unclassified",
   "source": "bse"
  }
 ]
