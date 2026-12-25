@@ -3,90 +3,90 @@
   "ticker": "HDFCBANK",
   "price": 860,
   "mcap": 1327214,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "BAJFINANCE",
   "price": 1075,
   "mcap": 682088,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "CHOLAFIN",
   "price": 1743,
   "mcap": 149513,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "TITAN",
   "price": 4776,
   "mcap": 424007,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "TRENT",
   "price": 3211,
   "mcap": 171221,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "ASIANPAINT",
   "price": 2470,
   "mcap": 236922,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "DIXON",
   "price": 12384,
   "mcap": 75800,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "PIIND",
   "price": 1278,
   "mcap": 19390,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "SRF",
   "price": 2431,
   "mcap": 72058,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "POLYCAB",
   "price": 7085,
   "mcap": 106778,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "PERSISTENT",
   "price": 6035,
   "mcap": 100081,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "KPITTECH",
   "price": 548,
   "mcap": 15023,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "SUNPHARMA",
   "price": 2130,
   "mcap": 511178,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "LT",
   "price": 4220,
   "mcap": 580637,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  },
  {
   "ticker": "ETERNAL",
   "price": 407,
   "mcap": 392914,
-  "priceAsOf": "2026-12-24"
+  "priceAsOf": "2026-12-25"
  }
 ]
