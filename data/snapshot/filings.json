@@ -1,5 +1,45 @@
 [
  {
+  "id": "44ddc4ec-6cc3-4135-b53a-c1e84a4d5486",
+  "ticker": "ETERNAL",
+  "at": "2026-12-29T19:24:43+05:30",
+  "title": "General Updates",
+  "summary": "Eternal Limited has informed the exchange regarding the order received from Additional Commissioner, CGST Gurugram Commissionerate.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2ef19ec2-75b4-47bf-84be-e827cfebb54e.pdf",
+  "category": "litigation",
+  "source": "bse"
+ },
+ {
+  "id": "767a6989-3e9f-494d-8d15-1af281e73807",
+  "ticker": "DIXON",
+  "at": "2026-12-29T19:16:51+05:30",
+  "title": "Announcement Under Regulation 30 Of SEBI LODR- Updates",
+  "summary": "Announcement under Regulation 30 of SEBI LODR- Updates",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9329d63f-0cb1-4a46-96c2-fd40ae506977.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "7150be8b-d9c6-4346-936e-212800a30d78",
+  "ticker": "BAJFINANCE",
+  "at": "2026-12-29T16:40:32+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Closure of Trading Window.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b1e01a4-6c6b-4101-a2d6-d78cc18b00ac.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "39c320b2-4fd0-4d98-88ac-7a07e3739123",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-29T13:37:23+05:30",
+  "title": "Imposition Of Fines & Penalty",
+  "summary": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2cb2cbe4-e814-428c-a846-161a88322ce6.pdf",
+  "category": "litigation",
+  "source": "bse"
+ },
+ {
   "id": "2abd675f-159a-47d8-8871-e3f5709d1c90",
   "ticker": "POLYCAB",
   "at": "2026-12-28T16:14:07+05:30",
@@ -1317,16 +1357,6 @@
   "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A of Part A of Schedule III of the said ....",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65da902c-a983-4348-82f8-5aa6299ed755.pdf",
   "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "abe06ad1-3870-4830-a71b-7a2f689b8928",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-28T17:53:36+05:30",
-  "title": "Establishment Of Euro Medium Term Note Programme ('MTN Programme')",
-  "summary": "Establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/77ce40ed-ccd4-4c59-b454-b8da22611a0e.pdf",
-  "category": "unclassified",
   "source": "bse"
  }
 ]
