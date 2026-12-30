@@ -1,5 +1,65 @@
 [
  {
+  "id": "73a772f7-ea0a-4e58-b038-80f87d939c02",
+  "ticker": "DIXON",
+  "at": "2026-12-30T18:02:57+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Closure of Trading Window with effect from 1st January, 2027 until forty-eight hours after the declaration of financial results (standalone & consolidated) of the Company for the quarter ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d053db33-5ddd-4acb-aff4-0b9d10d932c4.pdf",
+  "category": "results",
+  "source": "bse"
+ },
+ {
+  "id": "ce7619b2-19fc-4f92-8d96-362e50b986dd",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-30T17:12:49+05:30",
+  "title": "Regulation 30 - Imposition Of Fines & Penalty",
+  "summary": "Find enclosed details with respect to order dated 29th December 2026 passed by the Additional Commissioner of Central Tax, Bengaluru, Karnataka, imposing penalty",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/693460a1-6ed2-4eee-913f-4f8615867676.pdf",
+  "category": "litigation",
+  "source": "bse"
+ },
+ {
+  "id": "c200a36b-ffea-4545-a7f7-017afec15c81",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-30T16:00:47+05:30",
+  "title": "Imposition Of Fines And Penalty",
+  "summary": "An order has been passed by the GST authority imposing penalty.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd22de15-a3dd-47f7-b6da-fc4085090c7f.pdf",
+  "category": "litigation",
+  "source": "bse"
+ },
+ {
+  "id": "1df05df7-38e2-461e-a140-fe2deb5439c2",
+  "ticker": "BAJFINANCE",
+  "at": "2026-12-30T11:32:18+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Allotment",
+  "summary": "Allotment of Secured Redeemable Non-Convertible Debentures on Private Placement Basis",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f58fb5a6-b426-4fca-b2a2-962b28971941.pdf",
+  "category": "fund_raise",
+  "source": "bse"
+ },
+ {
+  "id": "8abf9531-4050-4e2b-a98f-f2faf7e921ff",
+  "ticker": "DIXON",
+  "at": "2026-12-30T09:56:39+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of schedule III of the said ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2f4c5e00-569b-4bd2-8796-7849f2bedee7.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "dd090c87-0636-4733-b9fc-611f22d4c539",
+  "ticker": "DIXON",
+  "at": "2026-12-30T09:12:54+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "We wish to inform you that Dixon Technologies (India) Limited ('Company') has arranged a Conference Call for discussion on the recent development for HKC display Joint Venture on Wednesday, ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5741ff46-ec0d-44d2-99ba-4e3e5c1de8a5.pdf",
+  "category": "earnings_call",
+  "source": "bse"
+ },
+ {
   "id": "44ddc4ec-6cc3-4135-b53a-c1e84a4d5486",
   "ticker": "ETERNAL",
   "at": "2026-12-29T19:24:43+05:30",
@@ -1347,16 +1407,6 @@
   "summary": "Allotment of 1194520 equity shares pursuant to exercise of ESOP/RSU",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf",
   "category": "unclassified",
-  "source": "bse"
- },
- {
-  "id": "40e0e13c-e11b-48e7-b9c6-61e4111b5053",
-  "ticker": "DIXON",
-  "at": "2026-11-29T13:26:35+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A of Part A of Schedule III of the said ....",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65da902c-a983-4348-82f8-5aa6299ed755.pdf",
-  "category": "investor_meetings",
   "source": "bse"
  }
 ]
