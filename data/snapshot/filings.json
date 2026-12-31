@@ -1,5 +1,125 @@
 [
  {
+  "id": "c559f079-7733-458b-a578-4673135d00f8",
+  "ticker": "CHOLAFIN",
+  "at": "2026-12-31T21:34:24+05:30",
+  "title": "Announcement Under Regulation 30 Of SEBI LODR",
+  "summary": "Announcement under Regulation 30 of SEBI LODR",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e6af1ff-994a-4d6f-a818-e4de4261eb2f.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "5212a95b-1f23-4797-af23-0742783a43c2",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-31T20:21:52+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+  "summary": "Superannuation of Mr. Kaizad Bharucha as the Deputy Managing Director of HDFC Bank Limited",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/98f7bde9-9581-48f7-895e-681a047cdca7.pdf",
+  "category": "management_change",
+  "source": "bse"
+ },
+ {
+  "id": "4c64e0c3-6943-4f2e-bf86-bdd244687a70",
+  "ticker": "ETERNAL",
+  "at": "2026-12-31T20:20:37+05:30",
+  "title": "General Updates",
+  "summary": "Eternal Limited has filed with exchange order received from Additional Commissioner, Chennai North Commissionerate, Tamil Nadu.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08c7aaa6-03a6-443a-a3ec-e7599cffb07d.pdf",
+  "category": "litigation",
+  "source": "bse"
+ },
+ {
+  "id": "1af316e6-2749-4c44-bd6a-152ffad79f88",
+  "ticker": "HDFCBANK",
+  "at": "2026-12-31T18:48:38+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+  "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4241160-b19e-4b3a-ad9d-81c84abc5eb3.pdf",
+  "category": "management_change",
+  "source": "bse"
+ },
+ {
+  "id": "18628fe4-9964-4a74-943e-e79de19c915e",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-31T17:42:51+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+  "summary": "Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/44abe0bc-fb2e-4292-98f9-d3a87168e910.pdf",
+  "category": "investor_meetings",
+  "source": "bse"
+ },
+ {
+  "id": "45d61b29-8d01-419c-885d-873f90afe5db",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-31T17:04:11+05:30",
+  "title": "Board Meeting Intimation for Board Meeting Intimation For Consideration Of Audited Standalone And Unaudited Consolidated Financial Results Of The Company For The Quarter And Nine Months Period Ending 31St December 2026",
+  "summary": "Asian Paints Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 19/01/2027 ,inter alia, to consider and approve 1. Audited standalone financial ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33c893f6-e1fc-4864-aa71-ffbf8f419fa7.pdf",
+  "category": "results",
+  "source": "bse"
+ },
+ {
+  "id": "9a934813-6858-4cfe-bd04-ee08d8566034",
+  "ticker": "LT",
+  "at": "2026-12-31T17:04:00+05:30",
+  "title": "Completion Of Business Transfer Agreement With Vyoma.AI Limited (Vyoma), Wholly Owned Subsidiary Of The Company And Share Purchase Agreement Towards Sale Of Entire Stake Held In L&T Network Services Private Limited (LTNSPL) To Vyoma",
+  "summary": "Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7223ca3f-131d-4db1-8238-9425e0144656.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "eb003354-c7bb-4b29-8371-64b3da0f2aa1",
+  "ticker": "ASIANPAINT",
+  "at": "2026-12-31T16:17:47+05:30",
+  "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+  "summary": "Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity ....",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cb97ccef-1ba9-4183-aa96-b2c511155cee.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "4c8c85b9-540b-4f06-a751-f7fe3562ad52",
+  "ticker": "ETERNAL",
+  "at": "2026-12-31T13:26:05+05:30",
+  "title": "General Updates",
+  "summary": "Eternal Limited has informed the exchanged regarding the orders received from Deputy Commissioner of State Tax, Large Taxpayer Unit (WBGST) and State Tax Officer, Vadodara, Gujarat.",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/767a5086-56a7-4ae5-a266-0c2ebd043b81.pdf",
+  "category": "litigation",
+  "source": "bse"
+ },
+ {
+  "id": "b2434bf4-0aa5-4cb2-8b09-6c4837e869c1",
+  "ticker": "DIXON",
+  "at": "2026-12-31T12:41:26+05:30",
+  "title": "Announcement Under Regulation 30 Of SEBI LODR- ESG Rating",
+  "summary": "Announcement under Regulation 30 of SEBI LODR- ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited for FY 2026",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a0df8158-360d-4aca-bf2f-5e18874d2902.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "32463238-7428-4c85-afc0-9395b5ffbc4d",
+  "ticker": "SRF",
+  "at": "2026-12-31T11:38:26+05:30",
+  "title": "Closure of Trading Window",
+  "summary": "Intimation regarding closure of Trading Window",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8baa819a-b452-48f7-b114-b08ed3cef763.pdf",
+  "category": "unclassified",
+  "source": "bse"
+ },
+ {
+  "id": "0149b3f2-6920-4330-9fc5-f6e2c3c83c75",
+  "ticker": "PIIND",
+  "at": "2026-12-31T11:38:19+05:30",
+  "title": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+  "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for ICICI Prudential Mutual Fund",
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0149B3F2_6920_4330_9FC5_F6E2C3C83C75_113814.pdf",
+  "category": "M&A",
+  "source": "bse"
+ },
+ {
   "id": "73a772f7-ea0a-4e58-b038-80f87d939c02",
   "ticker": "DIXON",
   "at": "2026-12-30T18:02:57+05:30",
@@ -1347,66 +1467,6 @@
   "summary": "L&T Wins Orders (Mega*) from GRSE for Construction of Two Next Generation Corvettes",
   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/689168b7-d6ee-4385-9af3-209ad5499c41.pdf",
   "category": "press_release",
-  "source": "bse"
- },
- {
-  "id": "8d26f2cb-95eb-478b-8cb5-d2b23cc6624f",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-30T20:31:49+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-  "summary": "Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "53afaa9d-bcab-41bb-9056-916e597eec51",
-  "ticker": "ETERNAL",
-  "at": "2026-11-30T20:01:36+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Eternal Limited has informed the exchange about schedule of participation in the investor group meeting.",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6d68c58f-64c1-418f-9981-6bf94b0d83e8.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "44b169d3-9154-41af-8587-fe7f13375f83",
-  "ticker": "BAJFINANCE",
-  "at": "2026-11-30T18:08:22+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-  "summary": "Appointment of Shri Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer effective today i.e. 30 November 2026",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/734b7a80-2ba6-4add-9259-fe9c315defd9.pdf",
-  "category": "management_change",
-  "source": "bse"
- },
- {
-  "id": "f360b5a1-17be-4090-984d-b9308ea547ae",
-  "ticker": "TRENT",
-  "at": "2026-11-30T17:36:42+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation of schedule of Analyst / Institutional Investors Meeting",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "c540c34e-9106-4788-a5ab-ffd4efa3428a",
-  "ticker": "PIIND",
-  "at": "2026-11-30T17:23:04+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-  "summary": "Intimation for interaction with Trust Mutual Fund",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/089d6ceb-c8fc-4d29-99b2-9bc5be38b5a4.pdf",
-  "category": "investor_meetings",
-  "source": "bse"
- },
- {
-  "id": "89c89ef4-cd6e-4c9c-a455-249475ba685b",
-  "ticker": "HDFCBANK",
-  "at": "2026-11-30T12:29:35+05:30",
-  "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-  "summary": "Allotment of 1194520 equity shares pursuant to exercise of ESOP/RSU",
-  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf",
-  "category": "unclassified",
   "source": "bse"
  }
 ]
