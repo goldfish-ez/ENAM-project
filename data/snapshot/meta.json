@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T20:39:19.145Z",
+ "asOf": "2027-01-01T20:57:47.141Z",
  "filingsSource": "BSE announcements API",
  "pricesSource": "Yahoo Finance chart API",
  "fundamentalsSource": "screener.in",
@@ -10,9 +10,5 @@
   "costUsd": 0,
   "lifetimeCalls": 0
  },
- "errors": [
-  "screener TRENT: fetch failed",
-  "screener POLYCAB: fetch failed",
-  "screener SUNPHARMA: fetch failed"
- ]
+ "errors": []
 }
